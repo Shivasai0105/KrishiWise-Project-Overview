@@ -1,0 +1,4 @@
+Source_ID,Pages,Content_Type,Uptake_Removal_Tables,Evidence_Class,Limitation
+ICAR_KHARIF_2025,259-262 (Telangana),Fertilizer application recommendations (4 pages),False,E2,"Fertilizer dose advisory only -> CP7, NOT uptake/removal"
+TNAU_AGRI_2020,"19 STCR pages (pp.33,42,80,96,107,117,123,132,135,149,158,196,199,228,269+) + 277 fert pages",STCR target-yield equations & fertilizer recommendations,True,E3,Tamil Nadu E3 non-regional reference only
+TNAU_HORT_2020,"pp.9, 384, 403 + 237 fert pages",Horticultural STCR / fertilizer recommendations,True,E3,Tamil Nadu E3 non-regional reference only

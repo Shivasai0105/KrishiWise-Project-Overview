@@ -1,0 +1,9 @@
+{
+  "acquired_at_utc": "2026-12-12T07:07:59.431777+00:00",
+  "endpoint": "https://api.data.gov.in/resource/35985678-0d79-46b4-9ed6-6f13308a1d24",
+  "unique_dates_queried": 225,
+  "total_ogd_records_acquired": 79616,
+  "arrivals_included": false,
+  "consolidated_csv": "ogd_telangana_sample_dates_2021_2024.csv",
+  "consolidated_csv_sha256": "ca97cddfe667fe0bbf1f8cd4e9c4ee3045219c8e88201d3bf6e99a2cb2c279e5"
+}

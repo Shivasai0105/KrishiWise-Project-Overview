@@ -1,0 +1,21 @@
+Dimension_ID,Dimension_Name,Standard_Unit
+NUT-DIM-01,Total_N_Uptake,kg N/ha
+NUT-DIM-02,Total_P_Uptake,kg P/ha
+NUT-DIM-03,Total_K_Uptake,kg K/ha
+NUT-DIM-04,N_Uptake_Per_Unit_Yield,kg N/t
+NUT-DIM-05,P_Uptake_Per_Unit_Yield,kg P/t
+NUT-DIM-06,K_Uptake_Per_Unit_Yield,kg K/t
+NUT-DIM-07,Harvested_Product_N_Conc,% or g/kg
+NUT-DIM-08,Harvested_Product_P_Conc,% or g/kg
+NUT-DIM-09,Harvested_Product_K_Conc,% or g/kg
+NUT-DIM-10,Residue_N_Conc,% or g/kg
+NUT-DIM-11,Residue_P_Conc,% or g/kg
+NUT-DIM-12,Residue_K_Conc,% or g/kg
+NUT-DIM-13,Harvested_Biomass,t/ha
+NUT-DIM-14,Residue_Biomass,t/ha
+NUT-DIM-15,Residue_To_Product_Ratio,ratio
+NUT-DIM-16,Biological_Nitrogen_Fixation,kg N/ha
+NUT-DIM-17,Nutrient_Removal_Per_Unit_Yield,kg/t
+NUT-DIM-18,STCR_Nutrient_Req_Per_Unit_Yield,kg/q
+NUT-DIM-19,Fertilizer_Equivalent_Contribution,kg N/ha equiv.
+NUT-DIM-20,Residue_Release_Timing,weeks/days

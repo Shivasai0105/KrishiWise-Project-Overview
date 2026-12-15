@@ -1,0 +1,5 @@
+STCR_Term,Definition,Restriction
+NR (Nutrient Requirement),kg of nutrient (N/P2O5/K2O) required per quintal of economic yield,Do NOT equate with harvested removal without partitioning
+Cs (Soil Contribution %),Percentage of soil-test available nutrient utilized by crop,Calibration-specific to soil test method
+Cf (Fertilizer Contribution %),Percentage of applied fertilizer nutrient utilized by crop,Location & season calibrated
+Co (Organic Manure Contribution %),Percentage of organic manure nutrient utilized,Do not transfer blindly across agroclimatic zones

@@ -1,0 +1,200 @@
+{
+  "queried_at_utc": "2026-12-12T07:00:55.819081+00:00",
+  "endpoint": "https://api.data.gov.in/resource/35985678-0d79-46b4-9ed6-6f13308a1d24",
+  "params": {
+    "format": "json",
+    "limit": 10,
+    "offset": 0
+  },
+  "total": 83667873,
+  "count": 10,
+  "fields": [
+    {
+      "name": "Arrival_Date",
+      "id": "Arrival_Date",
+      "type": "date"
+    },
+    {
+      "name": "Commodity",
+      "id": "Commodity",
+      "type": "keyword"
+    },
+    {
+      "name": "Commodity_Code",
+      "id": "Commodity_Code",
+      "type": "keyword"
+    },
+    {
+      "name": "District",
+      "id": "District",
+      "type": "keyword"
+    },
+    {
+      "name": "Grade",
+      "id": "Grade",
+      "type": "keyword"
+    },
+    {
+      "name": "Market",
+      "id": "Market",
+      "type": "keyword"
+    },
+    {
+      "name": "Max_Price",
+      "id": "Max_Price",
+      "type": "keyword"
+    },
+    {
+      "name": "Min_Price",
+      "id": "Min_Price",
+      "type": "keyword"
+    },
+    {
+      "name": "Modal_Price",
+      "id": "Modal_Price",
+      "type": "keyword"
+    },
+    {
+      "name": "State",
+      "id": "State",
+      "type": "keyword"
+    },
+    {
+      "name": "Variety",
+      "id": "Variety",
+      "type": "keyword"
+    }
+  ],
+  "records": [
+    {
+      "Arrival_Date": "21/03/2006",
+      "Commodity": "Mataki",
+      "Commodity_Code": "93",
+      "District": "Nashik",
+      "Grade": "FAQ",
+      "Market": "Malegaon",
+      "Max_Price": "3030",
+      "Min_Price": "2862",
+      "Modal_Price": "2862",
+      "State": "Maharashtra",
+      "Variety": "Other"
+    },
+    {
+      "Arrival_Date": "25/03/2006",
+      "Commodity": "Mataki",
+      "Commodity_Code": "93",
+      "District": "Nashik",
+      "Grade": "FAQ",
+      "Market": "Malegaon",
+      "Max_Price": "2971",
+      "Min_Price": "2275",
+      "Modal_Price": "2900",
+      "State": "Maharashtra",
+      "Variety": "Other"
+    },
+    {
+      "Arrival_Date": "10/04/2006",
+      "Commodity": "Mataki",
+      "Commodity_Code": "93",
+      "District": "Nashik",
+      "Grade": "FAQ",
+      "Market": "Malegaon",
+      "Max_Price": "3321",
+      "Min_Price": "3046",
+      "Modal_Price": "3211",
+      "State": "Maharashtra",
+      "Variety": "Other"
+    },
+    {
+      "Arrival_Date": "13/04/2006",
+      "Commodity": "Mataki",
+      "Commodity_Code": "93",
+      "District": "Nashik",
+      "Grade": "FAQ",
+      "Market": "Malegaon",
+      "Max_Price": "3411",
+      "Min_Price": "3221",
+      "Modal_Price": "3221",
+      "State": "Maharashtra",
+      "Variety": "Other"
+    },
+    {
+      "Arrival_Date": "25/04/2006",
+      "Commodity": "Mataki",
+      "Commodity_Code": "93",
+      "District": "Nashik",
+      "Grade": "FAQ",
+      "Market": "Malegaon",
+      "Max_Price": "3201",
+      "Min_Price": "3201",
+      "Modal_Price": "3201",
+      "State": "Maharashtra",
+      "Variety": "Other"
+    },
+    {
+      "Arrival_Date": "08/05/2006",
+      "Commodity": "Mataki",
+      "Commodity_Code": "93",
+      "District": "Nashik",
+      "Grade": "FAQ",
+      "Market": "Malegaon",
+      "Max_Price": "3100",
+      "Min_Price": "2891",
+      "Modal_Price": "3000",
+      "State": "Maharashtra",
+      "Variety": "Other"
+    },
+    {
+      "Arrival_Date": "15/05/2006",
+      "Commodity": "Mataki",
+      "Commodity_Code": "93",
+      "District": "Nashik",
+      "Grade": "FAQ",
+      "Market": "Malegaon",
+      "Max_Price": "3075",
+      "Min_Price": "2900",
+      "Modal_Price": "3050",
+      "State": "Maharashtra",
+      "Variety": "Other"
+    },
+    {
+      "Arrival_Date": "17/05/2006",
+      "Commodity": "Mataki",
+      "Commodity_Code": "93",
+      "District": "Nashik",
+      "Grade": "FAQ",
+      "Market": "Malegaon",
+      "Max_Price": "3305",
+      "Min_Price": "3305",
+      "Modal_Price": "3305",
+      "State": "Maharashtra",
+      "Variety": "Other"
+    },
+    {
+      "Arrival_Date": "29/05/2006",
+      "Commodity": "Mataki",
+      "Commodity_Code": "93",
+      "District": "Nashik",
+      "Grade": "FAQ",
+      "Market": "Malegaon",
+      "Max_Price": "2951",
+      "Min_Price": "2900",
+      "Modal_Price": "2951",
+      "State": "Maharashtra",
+      "Variety": "Other"
+    },
+    {
+      "Arrival_Date": "01/06/2006",
+      "Commodity": "Mataki",
+      "Commodity_Code": "93",
+      "District": "Nashik",
+      "Grade": "FAQ",
+      "Market": "Malegaon",
+      "Max_Price": "3252",
+      "Min_Price": "2875",
+      "Modal_Price": "3111",
+      "State": "Maharashtra",
+      "Variety": "Other"
+    }
+  ]
+}

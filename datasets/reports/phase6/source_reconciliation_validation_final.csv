@@ -1,0 +1,42 @@
+Source_File,Raw_Source_Records,TG_Candidate_Records,Validation_Denominator,Accepted,Exact_Duplicates,Quarantined,Rejected,Deferred,Superseded_or_Reference,Total_Accounted,Reconciliation_Diff,Status
+Indian_crop_production_yield_dataset.csv,575879,10253,10253,8970,0,1264,19,0,0,10253,0,PASS
+crop_long_1997_2015.csv,246091,5649,5649,0,0,0,0,0,5649,5649,0,PASS
+crop_production.csv,246091,5649,5649,0,0,0,0,0,5649,5649,0,PASS
+crop_yield.csv,19689,397,397,397,0,0,0,0,0,397,0,PASS
+climate_features_district_year_season.csv,83220,3762,3762,3762,0,0,0,0,0,3762,0,PASS
+rainfall_districtwise_daily_imd.csv,76383,3465,3465,3465,0,0,0,0,0,3465,0,PASS
+soil_features_district.csv,735,33,33,33,0,0,0,0,0,33,0,PASS
+Nutrient.csv,27,1,1,1,0,0,0,0,0,1,0,PASS
+soil.csv,673,34,34,34,0,0,0,0,0,34,0,PASS
+WISE3_SITE.csv,10253,11,11,11,0,0,0,0,0,11,0,PASS
+WISE3_HORIZON.csv,47833,62,62,62,0,0,0,0,0,62,0,PASS
+combined3.csv,414348,414348,414348,405171,190,8987,0,0,0,414348,0,PASS
+"Crop_Season_Wise_Price_Arrival_*.csv (4 unique, 0 dup)",81,0,81,81,0,0,0,0,0,81,0,PASS
+Visit1  Level - 01 (Block 1) -identification of sample household.csv,58040,1270,1270,1270,0,0,0,0,0,1270,0,PASS
+Visit2  Level - 01 (Block 1) -identification of sample household.csv,56899,1260,1260,1260,0,0,0,0,0,1260,0,PASS
+Visit1  Level - 04 (Block 5) - particulars of land of the household and its operation during the period July- December 2018.csv,169043,3720,3720,3720,0,0,0,0,0,3720,0,PASS
+Visit2  Level - 04 (Block 5) - particulars of land of the household and its operation during the period July- December 2018.csv,165843,3636,3636,3636,0,0,0,0,0,3636,0,PASS
+Visit 1 Level - 06 (Block 6) output of crops produced during the period July - December 2018.csv,109920,2334,2334,2334,0,0,0,0,0,2334,0,PASS
+Visit 2 Level - 06 (Block 6) output of crops produced during the period July - December 2018.csv,88791,1329,1329,1329,0,0,0,0,0,1329,0,PASS
+Visit 1 Level 07 (Block 6) output of crops produced during the period July - December 2018.csv,109920,2334,2334,2334,0,0,0,0,0,2334,0,PASS
+Visit 2 Level 07 (Block 6) output of crops produced during the period July - December 2018.csv,88791,1329,1329,1329,0,0,0,0,0,1329,0,PASS
+Visit 1 Level 8 (Block 7) particulars of input and other expenses for crop production from July - December 2018.csv,340774,9337,9337,9337,0,0,0,0,0,9337,0,PASS
+Visit 2  Level 8 (Block 7) particulars of input and other expenses for crop production from July - December 2018.csv,262843,5731,5731,5731,0,0,0,0,0,5731,0,PASS
+Visit 1 Level 17 (Block 15) access to technical advice related to the agricultural activity undertook by the household during the period July - December 2018.csv,731344,16176,16176,16176,0,0,0,0,0,16176,0,PASS
+Visit 2  Level 17 (Block 15) access to technical advice related to the agricultural activity undertook by the household during the period July - December 2018.csv,715762,16032,16032,16032,0,0,0,0,0,16032,0,PASS
+Visit 1 Level 16 (Block 14) awareness about Minimum Support Price (MSP).csv,47918,1274,1274,1274,0,0,0,0,0,1274,0,PASS
+Visit 2 Level 16 (Block 14) awareness about Minimum Support Price (MSP).csv,35131,642,642,642,0,0,0,0,0,642,0,PASS
+Visit 1 Level 18 (Block 16) particulars of other aspects of farming during the period July - December 2018.csv,66217,1365,1365,1365,0,0,0,0,0,1365,0,PASS
+Visit 2 Level 18 (Block 16) particulars of other aspects of farming during the period July - December 2018.csv,55367,733,733,733,0,0,0,0,0,733,0,PASS
+Test.csv,2718,2718,2718,2718,0,0,0,0,0,2718,0,PASS
+indian_agriculture_realistic_dataset.csv,15000,911,15000,0,0,15000,0,0,0,15000,0,PASS
+data_core.csv,8000,0,8000,8000,0,0,0,0,0,8000,0,PASS
+Train Dataset.csv,18079,0,18079,7165,10914,0,0,0,0,18079,0,PASS
+Test Dataset.csv,18079,0,18079,0,18079,0,0,0,0,18079,0,PASS
+Soil Nutrients.csv,15400,0,15400,15400,0,0,0,0,0,15400,0,PASS
+Crop Recommendation using Soil Properties and Weather Prediction.csv,3867,0,3867,3867,0,0,0,0,0,3867,0,PASS
+dataset.csv,620,0,620,620,0,0,0,0,0,620,0,PASS
+agriculture_dataset.csv,50,0,50,50,0,0,0,0,0,50,0,PASS
+crop_labels_district_year_season.csv,34903,453,453,453,0,0,0,0,0,453,0,PASS
+datafile (1).csv,49,0,49,0,0,0,0,0,49,49,0,PASS
+S-7-3-48-992.pdf,10,5,10,5,0,0,0,0,5,10,0,PASS

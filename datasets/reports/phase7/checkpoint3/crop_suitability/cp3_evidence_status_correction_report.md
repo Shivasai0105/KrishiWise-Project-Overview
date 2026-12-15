@@ -1,0 +1,4 @@
+# KrishiWise — CP3.1A Evidence Status & Roadmap Correction Report
+
+1. **Matrix Correction (`210` cells):** Reclassified UPAg (`Kharif/Rabi`), Horticulture (`OPEN/POLYHOUSE`), and NSS (`b5q12`) entries from `EVIDENCE_LOCATED`/`PARTIALLY_SUPPORTED` to **`OBSERVED_CULTIVATION_CONTEXT_ONLY`**, because observed cultivation is not agronomic suitability. Marked `REQUIRES_TELUGU_VERIFICATION` **only** where an actual November 2026 Telugu article was verified on TOC (`pp. 23, 26, 37`).
+2. **Roadmap Correction (Task 7):** Corrected `cp3_original_parameter_scope.csv` so `PRM-108` routes to **`CP7` (Fertilizer KB)** and **`CP8` (Pest & Pesticide KB)** rather than `CP6` (which is **Residual Nutrient Scenario Design**). Approved roadmap: `CP4` Crop rotation → `CP5` Nutrient requirements → `CP6` Residual nutrient scenario → `CP7` Fertilizer KB → `CP8` Pest & pesticide KB → `CP9` Management & loss sensitivity → `CP10` Scenario generation.

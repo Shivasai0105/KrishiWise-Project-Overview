@@ -1,0 +1,446 @@
+Original_Crop_Name,Original_Crop_Code,Standardized_Crop_ID,Standardized_Crop_Name,Commodity_Form,Variety,Source_Dataset,Mapping_Status,Supporting_Documentation
+Bajra(Pearl Millet/Cumbu),N/A,CRP-020,Bajra(Pearl Millet/Cumbu),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-00_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Barley(Jau),N/A,CRP-021,Barley(Jau),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-00_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Bengal Gram(Gram)(Whole),N/A,CRP-022,Bengal Gram(Gram)(Whole),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-00_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Black Gram(Urd Beans)(Whole),N/A,CRP-023,Black Gram(Urd Beans)(Whole),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-00_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Copra,N/A,CRP-024,Copra,UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-00_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Cotton,N/A,CRP-002B,Cotton (Form Unverified: Kapas vs Lint),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-00_PM.csv,UNVERIFIED_PRODUCT_FORM,Distinct crop vs marketable product identity
+Green Gram(Moong)(Whole),N/A,CRP-025,Green Gram(Moong)(Whole),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-00_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Groundnut,N/A,CRP-007A,Groundnut (Form Unverified: Pods vs Kernels),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-00_PM.csv,UNVERIFIED_PRODUCT_FORM,Distinct crop vs marketable product identity
+Jowar(Sorghum),N/A,CRP-026,Jowar(Sorghum),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-00_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Jute,N/A,CRP-027,Jute,UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-00_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Lentil(Masur)(Whole),N/A,CRP-028,Lentil(Masur)(Whole),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-00_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Maize,N/A,CRP-003,Maize,Grain,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-00_PM.csv,VERIFIED,Distinct crop vs marketable product identity
+Mustard,N/A,CRP-029,Mustard,UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-00_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Niger Seed(Ramtil),N/A,CRP-030,Niger Seed(Ramtil),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-00_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Paddy(Common),N/A,CRP-031,Paddy(Common),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-00_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Ragi(Finger Millet),N/A,CRP-032,Ragi(Finger Millet),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-00_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Red gram/Arhar/Tur(whole),N/A,CRP-033,Red gram/Arhar/Tur(whole),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-00_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Safflower,N/A,CRP-034,Safflower,UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-00_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+"Sesamum(Sesame,Gingelly,Til)",N/A,CRP-035,"Sesamum(Sesame,Gingelly,Til)",UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-00_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Soyabean,N/A,CRP-036,Soyabean,UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-00_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Sugarcane,N/A,CRP-037,Sugarcane,UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-00_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Sunflower/Sunflower Seed,N/A,CRP-038,Sunflower/Sunflower Seed,UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-00_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Wheat,N/A,CRP-039,Wheat,UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-00_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Bajra(Pearl Millet/Cumbu),N/A,CRP-020,Bajra(Pearl Millet/Cumbu),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-44_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Barley(Jau),N/A,CRP-021,Barley(Jau),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-44_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Bengal Gram(Gram)(Whole),N/A,CRP-022,Bengal Gram(Gram)(Whole),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-44_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Black Gram(Urd Beans)(Whole),N/A,CRP-023,Black Gram(Urd Beans)(Whole),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-44_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Copra,N/A,CRP-024,Copra,UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-44_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Cotton,N/A,CRP-002B,Cotton (Form Unverified: Kapas vs Lint),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-44_PM.csv,UNVERIFIED_PRODUCT_FORM,Distinct crop vs marketable product identity
+Green Gram(Moong)(Whole),N/A,CRP-025,Green Gram(Moong)(Whole),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-44_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Groundnut,N/A,CRP-007A,Groundnut (Form Unverified: Pods vs Kernels),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-44_PM.csv,UNVERIFIED_PRODUCT_FORM,Distinct crop vs marketable product identity
+Jowar(Sorghum),N/A,CRP-026,Jowar(Sorghum),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-44_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Jute,N/A,CRP-027,Jute,UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-44_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Lentil(Masur)(Whole),N/A,CRP-028,Lentil(Masur)(Whole),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-44_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Maize,N/A,CRP-003,Maize,Grain,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-44_PM.csv,VERIFIED,Distinct crop vs marketable product identity
+Mustard,N/A,CRP-029,Mustard,UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-44_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Niger Seed(Ramtil),N/A,CRP-030,Niger Seed(Ramtil),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-44_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Paddy(Common),N/A,CRP-031,Paddy(Common),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-44_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Ragi(Finger Millet),N/A,CRP-032,Ragi(Finger Millet),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-44_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Red gram/Arhar/Tur(whole),N/A,CRP-033,Red gram/Arhar/Tur(whole),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-44_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Safflower,N/A,CRP-034,Safflower,UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-44_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+"Sesamum(Sesame,Gingelly,Til)",N/A,CRP-035,"Sesamum(Sesame,Gingelly,Til)",UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-44_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Soyabean,N/A,CRP-036,Soyabean,UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-44_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Sugarcane,N/A,CRP-037,Sugarcane,UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-44_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Sunflower/Sunflower Seed,N/A,CRP-038,Sunflower/Sunflower Seed,UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-44_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Toria,N/A,CRP-040,Toria,UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-44_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Wheat,N/A,CRP-039,Wheat,UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-40-44_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Bajra(Pearl Millet/Cumbu),N/A,CRP-020,Bajra(Pearl Millet/Cumbu),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-19_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Bengal Gram(Gram)(Whole),N/A,CRP-022,Bengal Gram(Gram)(Whole),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-19_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Black Gram(Urd Beans)(Whole),N/A,CRP-023,Black Gram(Urd Beans)(Whole),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-19_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Cotton,N/A,CRP-002B,Cotton (Form Unverified: Kapas vs Lint),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-19_PM.csv,UNVERIFIED_PRODUCT_FORM,Distinct crop vs marketable product identity
+Green Gram(Moong)(Whole),N/A,CRP-025,Green Gram(Moong)(Whole),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-19_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Groundnut,N/A,CRP-007A,Groundnut (Form Unverified: Pods vs Kernels),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-19_PM.csv,UNVERIFIED_PRODUCT_FORM,Distinct crop vs marketable product identity
+Jowar(Sorghum),N/A,CRP-026,Jowar(Sorghum),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-19_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Maize,N/A,CRP-003,Maize,Grain,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-19_PM.csv,VERIFIED,Distinct crop vs marketable product identity
+Mustard,N/A,CRP-029,Mustard,UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-19_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Paddy(Common),N/A,CRP-031,Paddy(Common),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-19_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Ragi(Finger Millet),N/A,CRP-032,Ragi(Finger Millet),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-19_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Red gram/Arhar/Tur(whole),N/A,CRP-033,Red gram/Arhar/Tur(whole),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-19_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Safflower,N/A,CRP-034,Safflower,UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-19_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+"Sesamum(Sesame,Gingelly,Til)",N/A,CRP-035,"Sesamum(Sesame,Gingelly,Til)",UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-19_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Soyabean,N/A,CRP-036,Soyabean,UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-19_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Sunflower/Sunflower Seed,N/A,CRP-038,Sunflower/Sunflower Seed,UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-19_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Wheat,N/A,CRP-039,Wheat,UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-19_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Bajra(Pearl Millet/Cumbu),N/A,CRP-020,Bajra(Pearl Millet/Cumbu),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-43_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Bengal Gram(Gram)(Whole),N/A,CRP-022,Bengal Gram(Gram)(Whole),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-43_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Black Gram(Urd Beans)(Whole),N/A,CRP-023,Black Gram(Urd Beans)(Whole),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-43_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Cotton,N/A,CRP-002B,Cotton (Form Unverified: Kapas vs Lint),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-43_PM.csv,UNVERIFIED_PRODUCT_FORM,Distinct crop vs marketable product identity
+Green Gram(Moong)(Whole),N/A,CRP-025,Green Gram(Moong)(Whole),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-43_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Groundnut,N/A,CRP-007A,Groundnut (Form Unverified: Pods vs Kernels),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-43_PM.csv,UNVERIFIED_PRODUCT_FORM,Distinct crop vs marketable product identity
+Jowar(Sorghum),N/A,CRP-026,Jowar(Sorghum),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-43_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Maize,N/A,CRP-003,Maize,Grain,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-43_PM.csv,VERIFIED,Distinct crop vs marketable product identity
+Mustard,N/A,CRP-029,Mustard,UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-43_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Paddy(Common),N/A,CRP-031,Paddy(Common),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-43_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Ragi(Finger Millet),N/A,CRP-032,Ragi(Finger Millet),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-43_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Red gram/Arhar/Tur(whole),N/A,CRP-033,Red gram/Arhar/Tur(whole),UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-43_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Safflower,N/A,CRP-034,Safflower,UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-43_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+"Sesamum(Sesame,Gingelly,Til)",N/A,CRP-035,"Sesamum(Sesame,Gingelly,Til)",UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-43_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Soyabean,N/A,CRP-036,Soyabean,UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-43_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Sunflower/Sunflower Seed,N/A,CRP-038,Sunflower/Sunflower Seed,UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-43_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Wheat,N/A,CRP-039,Wheat,UNVERIFIED_PRODUCT_FORM,N/A,Crop_Season_Wise_Price_Arrival_03-12-2026_12-41-43_PM.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+NSS_CODE_0101,0101,CRP-001,Paddy (Unhusked),Unhusked Paddy Grain (NSS 0101),N/A,Data_in_CSV (NSS 77th Block 6),VERIFIED,Distinct crop vs marketable product identity
+NSS_CODE_0102,0102,CRP-041,NSS_CODE_0102,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0104,0104,CRP-003,Maize (NSS 0104),Grain,N/A,Data_in_CSV (NSS 77th Block 6),VERIFIED,Distinct crop vs marketable product identity
+NSS_CODE_0106,0106,CRP-042,NSS_CODE_0106,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0201,0201,CRP-043,NSS_CODE_0201,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0202,0202,CRP-004,Red Gram / Tur (NSS 0202),Pulse Grain,N/A,Data_in_CSV (NSS 77th Block 6),VERIFIED,Distinct crop vs marketable product identity
+NSS_CODE_0203,0203,CRP-044,NSS_CODE_0203,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0204,0204,CRP-045,NSS_CODE_0204,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0207,0207,CRP-046,NSS_CODE_0207,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0208,0208,CRP-047,NSS_CODE_0208,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0401,0401,CRP-048,NSS_CODE_0401,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0502,0502,CRP-049,NSS_CODE_0502,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0504,0504,CRP-050,NSS_CODE_0504,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0588,0588,CRP-051,NSS_CODE_0588,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0601,0601,CRP-052,NSS_CODE_0601,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0603,0603,CRP-053,NSS_CODE_0603,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0604,0604,CRP-054,NSS_CODE_0604,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0605,0605,CRP-055,NSS_CODE_0605,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0614,0614,CRP-056,NSS_CODE_0614,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0615,0615,CRP-057,NSS_CODE_0615,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0616,0616,CRP-058,NSS_CODE_0616,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0624,0624,CRP-059,NSS_CODE_0624,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0701,0701,CRP-060,NSS_CODE_0701,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0801,0801,CRP-061,NSS_CODE_0801,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0806,0806,CRP-062,NSS_CODE_0806,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0808,0808,CRP-063,NSS_CODE_0808,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0810,0810,CRP-064,NSS_CODE_0810,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0811,0811,CRP-065,NSS_CODE_0811,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0813,0813,CRP-066,NSS_CODE_0813,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0814,0814,CRP-067,NSS_CODE_0814,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0816,0816,CRP-068,NSS_CODE_0816,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0817,0817,CRP-069,NSS_CODE_0817,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0819,0819,CRP-070,NSS_CODE_0819,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0821,0821,CRP-071,NSS_CODE_0821,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0823,0823,CRP-072,NSS_CODE_0823,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0888,0888,CRP-073,NSS_CODE_0888,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_0901,0901,CRP-074,NSS_CODE_0901,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_1001,1001,CRP-075,NSS_CODE_1001,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_1002,1002,CRP-076,NSS_CODE_1002,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_1009,1009,CRP-077,NSS_CODE_1009,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_1011,1011,CRP-078,NSS_CODE_1011,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_1101,1101,CRP-002B,Cotton (NSS 1101 - Form Unverified),UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),UNVERIFIED_PRODUCT_FORM,Distinct crop vs marketable product identity
+NSS_CODE_1102,1102,CRP-079,NSS_CODE_1102,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_1403,1403,CRP-080,NSS_CODE_1403,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_1488,1488,CRP-081,NSS_CODE_1488,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_1588,1588,CRP-082,NSS_CODE_1588,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_1601,1601,CRP-083,NSS_CODE_1601,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_1605,1605,CRP-084,NSS_CODE_1605,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_1688,1688,CRP-085,NSS_CODE_1688,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_1804,1804,CRP-086,NSS_CODE_1804,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_1988,1988,CRP-087,NSS_CODE_1988,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_5999,5999,CRP-088,NSS_CODE_5999,UNVERIFIED_PRODUCT_FORM,N/A,Data_in_CSV (NSS 77th Block 6),PENDING_77TH_CROP_CODE_TABLE,Distinct crop vs marketable product identity
+NSS_CODE_9999,9999,CRP-SYS-9999,All-Crops Summary Row (Exclude),Summary Record,N/A,Data_in_CSV (NSS 77th Block 6),VERIFIED,Distinct crop vs marketable product identity
+Arhar/Tur,N/A,CRP-004,Red Gram (Tur/Arhar),Pulse Grain,N/A,Indian_crop_production_yield_dataset.csv,VERIFIED,Distinct crop vs marketable product identity
+Bajra,N/A,CRP-089,Bajra,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Banana,N/A,CRP-090,Banana,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Beans & Mutter(Vegetable),N/A,CRP-091,Beans & Mutter(Vegetable),UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Bhindi,N/A,CRP-092,Bhindi,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Bottle Gourd,N/A,CRP-093,Bottle Gourd,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Brinjal,N/A,CRP-094,Brinjal,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Cabbage,N/A,CRP-095,Cabbage,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Cashewnut,N/A,CRP-096,Cashewnut,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Castor seed,N/A,CRP-097,Castor seed,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Citrus Fruit,N/A,CRP-098,Citrus Fruit,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Coconut,N/A,CRP-014,Coconut (Count-Reported),Whole Nuts (Count),N/A,Indian_crop_production_yield_dataset.csv,VERIFIED,Distinct crop vs marketable product identity
+Coriander,N/A,CRP-099,Coriander,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Cotton(lint),N/A,CRP-002A,Cotton (Lint),Lint Cotton (170kg Bales),N/A,Indian_crop_production_yield_dataset.csv,VERIFIED,Distinct crop vs marketable product identity
+Cowpea(Lobia),N/A,CRP-100,Cowpea(Lobia),UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Cucumber,N/A,CRP-101,Cucumber,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Dry chillies,N/A,CRP-008A,Chillies (Dry),Dry Spice,N/A,Indian_crop_production_yield_dataset.csv,VERIFIED,Distinct crop vs marketable product identity
+Dry ginger,N/A,CRP-102,Dry ginger,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Garlic,N/A,CRP-103,Garlic,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Ginger,N/A,CRP-104,Ginger,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Gram,N/A,CRP-005,Bengal Gram (Chickpea),Pulse Grain,N/A,Indian_crop_production_yield_dataset.csv,VERIFIED,Distinct crop vs marketable product identity
+Grapes,N/A,CRP-105,Grapes,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Groundnut,N/A,CRP-007A,Groundnut (Form Unverified: Pods vs Kernels),UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,UNVERIFIED_PRODUCT_FORM,Distinct crop vs marketable product identity
+Horse-gram,N/A,CRP-106,Horse-gram,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Jowar,N/A,CRP-107,Jowar,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Korra,N/A,CRP-108,Korra,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Linseed,N/A,CRP-109,Linseed,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Maize,N/A,CRP-003,Maize,Grain,N/A,Indian_crop_production_yield_dataset.csv,VERIFIED,Distinct crop vs marketable product identity
+Mango,N/A,CRP-110,Mango,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Masoor,N/A,CRP-111,Masoor,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Mesta,N/A,CRP-112,Mesta,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Moong(Green Gram),N/A,CRP-006,Green Gram (Moong),Pulse Grain,N/A,Indian_crop_production_yield_dataset.csv,VERIFIED,Distinct crop vs marketable product identity
+Niger seed,N/A,CRP-113,Niger seed,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Oilseeds total,N/A,CRP-114,Oilseeds total,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Onion,N/A,CRP-115,Onion,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Orange,N/A,CRP-116,Orange,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Other  Rabi pulses,N/A,CRP-117,Other  Rabi pulses,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Other Dry Fruit,N/A,CRP-118,Other Dry Fruit,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Other Fresh Fruits,N/A,CRP-119,Other Fresh Fruits,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Other Kharif pulses,N/A,CRP-120,Other Kharif pulses,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Other Rabi pulses,N/A,CRP-121,Other Rabi pulses,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Other Vegetables,N/A,CRP-122,Other Vegetables,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Papaya,N/A,CRP-123,Papaya,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Peas  (vegetable),N/A,CRP-124,Peas  (vegetable),UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Pome Fruit,N/A,CRP-125,Pome Fruit,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Potato,N/A,CRP-126,Potato,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Ragi,N/A,CRP-127,Ragi,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Rapeseed &Mustard,N/A,CRP-128,Rapeseed &Mustard,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Rice,N/A,CRP-001B,Rice (Milled),Milled Rice (Do NOT equate with Paddy),N/A,Indian_crop_production_yield_dataset.csv,VERIFIED,Distinct crop vs marketable product identity
+Safflower,N/A,CRP-034,Safflower,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Samai,N/A,CRP-129,Samai,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Sesamum,N/A,CRP-130,Sesamum,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Small millets,N/A,CRP-131,Small millets,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Soyabean,N/A,CRP-036,Soyabean,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Sugarcane,N/A,CRP-037,Sugarcane,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Sunflower,N/A,CRP-132,Sunflower,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Sweet potato,N/A,CRP-133,Sweet potato,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Tapioca,N/A,CRP-134,Tapioca,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Tobacco,N/A,CRP-135,Tobacco,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Tomato,N/A,CRP-136,Tomato,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Turmeric,N/A,CRP-137,Turmeric,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Urad,N/A,CRP-138,Urad,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Varagu,N/A,CRP-139,Varagu,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Wheat,N/A,CRP-039,Wheat,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+other fibres,N/A,CRP-140,other fibres,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+other misc. pulses,N/A,CRP-141,other misc. pulses,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+other oilseeds,N/A,CRP-142,other oilseeds,UNVERIFIED_PRODUCT_FORM,N/A,Indian_crop_production_yield_dataset.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Bengal Gram,N/A,CRP-143,Bengal Gram,UNVERIFIED_PRODUCT_FORM,N/A,Test.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Chillies,N/A,CRP-144,Chillies,UNVERIFIED_PRODUCT_FORM,N/A,Test.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Cotton,N/A,CRP-002B,Cotton (Form Unverified: Kapas vs Lint),UNVERIFIED_PRODUCT_FORM,N/A,Test.csv,UNVERIFIED_PRODUCT_FORM,Distinct crop vs marketable product identity
+Groundnut,N/A,CRP-007A,Groundnut (Form Unverified: Pods vs Kernels),UNVERIFIED_PRODUCT_FORM,N/A,Test.csv,UNVERIFIED_PRODUCT_FORM,Distinct crop vs marketable product identity
+Lentil,N/A,CRP-145,Lentil,UNVERIFIED_PRODUCT_FORM,N/A,Test.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Maize,N/A,CRP-003,Maize,Grain,N/A,Test.csv,VERIFIED,Distinct crop vs marketable product identity
+Mustard,N/A,CRP-029,Mustard,UNVERIFIED_PRODUCT_FORM,N/A,Test.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Onion,N/A,CRP-115,Onion,UNVERIFIED_PRODUCT_FORM,N/A,Test.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Paddy,N/A,CRP-001,Paddy (Unhusked),Unhusked Paddy Grain,N/A,Test.csv,VERIFIED,Distinct crop vs marketable product identity
+Pea,N/A,CRP-146,Pea,UNVERIFIED_PRODUCT_FORM,N/A,Test.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Red Gram,N/A,CRP-147,Red Gram,UNVERIFIED_PRODUCT_FORM,N/A,Test.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Rice,N/A,CRP-001B,Rice (Milled),Milled Rice (Do NOT equate with Paddy),N/A,Test.csv,VERIFIED,Distinct crop vs marketable product identity
+Sorghum,N/A,CRP-148,Sorghum,UNVERIFIED_PRODUCT_FORM,N/A,Test.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Soybean,N/A,CRP-149,Soybean,UNVERIFIED_PRODUCT_FORM,N/A,Test.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Tomato,N/A,CRP-136,Tomato,UNVERIFIED_PRODUCT_FORM,N/A,Test.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Wheat,N/A,CRP-039,Wheat,UNVERIFIED_PRODUCT_FORM,N/A,Test.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+cotton,N/A,CRP-002B,Cotton (Form Unverified: Kapas vs Lint),UNVERIFIED_PRODUCT_FORM,N/A,Test.csv,UNVERIFIED_PRODUCT_FORM,Distinct crop vs marketable product identity
+Ajwan,219,CRP-150,Ajwan,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Amaranthus,143,CRP-151,Amaranthus,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Amchur,70,CRP-152,Amchur,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Amla,154,CRP-153,Amla,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Apple,97,CRP-154,Apple,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Arati-Green Plantain,198,CRP-155,Arati-Green Plantain,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Ash Gourd,126,CRP-156,Ash Gourd,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Banana,80,CRP-090,Banana,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Bazra,220,CRP-157,Bazra,UNVERIFIED_PRODUCT_FORM,common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Beet Root,101,CRP-158,Beet Root,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Bengal Gram,14,CRP-143,Bengal Gram,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Ber,91,CRP-159,Ber,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Bitter Gourd,125,CRP-160,Bitter Gourd,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Black Gram,17,CRP-161,Black Gram,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Bottle Gourd,122,CRP-093,Bottle Gourd,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Brinjal,111,CRP-094,Brinjal,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Brinjal,111,CRP-094,Brinjal,UNVERIFIED_PRODUCT_FORM,Kalyani,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Brinjal,111,CRP-094,Brinjal,UNVERIFIED_PRODUCT_FORM,Round,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Cabbage,98,CRP-095,Cabbage,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Capsicum,199,CRP-162,Capsicum,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Carrot,103,CRP-163,Carrot,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Castor,31,CRP-164,Castor,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Casuarina,74,CRP-165,Casuarina,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Cattle(All),168,CRP-166,Cattle(All),UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Cauliflower,99,CRP-167,Cauliflower,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Chillies(Dry),54,CRP-168,Chillies(Dry),UNVERIFIED_PRODUCT_FORM,1048,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Chillies(Dry),54,CRP-168,Chillies(Dry),UNVERIFIED_PRODUCT_FORM,273,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Chillies(Dry),54,CRP-168,Chillies(Dry),UNVERIFIED_PRODUCT_FORM,Armoor,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Chillies(Dry),54,CRP-168,Chillies(Dry),UNVERIFIED_PRODUCT_FORM,Bydagi,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Chillies(Dry),54,CRP-168,Chillies(Dry),UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Chillies(Dry),54,CRP-168,Chillies(Dry),UNVERIFIED_PRODUCT_FORM,Deepika,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Chillies(Dry),54,CRP-168,Chillies(Dry),UNVERIFIED_PRODUCT_FORM,Desi,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Chillies(Dry),54,CRP-168,Chillies(Dry),UNVERIFIED_PRODUCT_FORM,Desi (Cold storage),combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Chillies(Dry),54,CRP-168,Chillies(Dry),UNVERIFIED_PRODUCT_FORM,Devanooru Delux,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Chillies(Dry),54,CRP-168,Chillies(Dry),UNVERIFIED_PRODUCT_FORM,G.T,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Chillies(Dry),54,CRP-168,Chillies(Dry),UNVERIFIED_PRODUCT_FORM,No.I,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Chillies(Dry),54,CRP-168,Chillies(Dry),UNVERIFIED_PRODUCT_FORM,No.II,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Chillies(Dry),54,CRP-168,Chillies(Dry),UNVERIFIED_PRODUCT_FORM,Sangam 858,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Chillies(Dry),54,CRP-168,Chillies(Dry),UNVERIFIED_PRODUCT_FORM,Single Patti,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Chillies(Dry),54,CRP-168,Chillies(Dry),UNVERIFIED_PRODUCT_FORM,Talu,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Chillies(Dry),54,CRP-168,Chillies(Dry),UNVERIFIED_PRODUCT_FORM,Teja,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Chillies(Dry),54,CRP-168,Chillies(Dry),UNVERIFIED_PRODUCT_FORM,Teja (Cold storage),combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Chillies(Dry),54,CRP-168,Chillies(Dry),UNVERIFIED_PRODUCT_FORM,US-341,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Chillies(Dry),54,CRP-168,Chillies(Dry),UNVERIFIED_PRODUCT_FORM,US-341 (Cold storage),combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Chillies(Dry),54,CRP-168,Chillies(Dry),UNVERIFIED_PRODUCT_FORM,Wonderhot,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Chillies(Dry),54,CRP-168,Chillies(Dry),UNVERIFIED_PRODUCT_FORM,Wonderhot (Cold storage),combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+ChowChow,200,CRP-169,ChowChow,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Cluster Beans,117,CRP-170,Cluster Beans,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Coconut,42,CRP-014,Coconut (Count-Reported),Whole Nuts (Count),Common,combined3.csv,VERIFIED,Distinct crop vs marketable product identity
+ColaCasio(Arvi),106,CRP-171,ColaCasio(Arvi),UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Coriander,58,CRP-099,Coriander,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Cotton,25,CRP-002B,Cotton (Form Unverified: Kapas vs Lint),UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,UNVERIFIED_PRODUCT_FORM,Distinct crop vs marketable product identity
+Cotton Seed,38,CRP-172,Cotton Seed,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Cowpea,22,CRP-173,Cowpea,UNVERIFIED_PRODUCT_FORM,Black,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Cowpea,22,CRP-173,Cowpea,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Cowpea,22,CRP-173,Cowpea,UNVERIFIED_PRODUCT_FORM,White,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Cucumber,129,CRP-101,Cucumber,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Culinery Banana,148,CRP-174,Culinery Banana,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Cumin,59,CRP-175,Cumin,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Custard apple,92,CRP-176,Custard apple,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Donda,155,CRP-177,Donda,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Drumstick,130,CRP-178,Drumstick,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Eucalyptus,73,CRP-179,Eucalyptus,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Field Bean,21,CRP-180,Field Bean,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Field Beans,118,CRP-181,Field Beans,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Fish,158,CRP-182,Fish,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+French Beans,116,CRP-183,French Beans,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Gajar,212,CRP-184,Gajar,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Garlic,56,CRP-103,Garlic,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Gingelly,32,CRP-185,Gingelly,UNVERIFIED_PRODUCT_FORM,Black,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Gingelly,32,CRP-185,Gingelly,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Gingelly,32,CRP-185,Gingelly,UNVERIFIED_PRODUCT_FORM,White,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Ginger,62,CRP-104,Ginger,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Grapes,81,CRP-105,Grapes,UNVERIFIED_PRODUCT_FORM,Black,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Grapes,81,CRP-105,Grapes,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Grapes,81,CRP-105,Grapes,UNVERIFIED_PRODUCT_FORM,White,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Green Chillies,113,CRP-008B,Chillies (Green),Fresh Vegetable,Common,combined3.csv,VERIFIED,Distinct crop vs marketable product identity
+Green Chillies (Bold),209,CRP-186,Green Chillies (Bold),UNVERIFIED_PRODUCT_FORM,common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Green Gram,16,CRP-187,Green Gram,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Green Mangos,197,CRP-188,Green Mangos,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Green Onion,110,CRP-189,Green Onion,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Green Peas,115,CRP-190,Green Peas,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Green Tamarind,147,CRP-191,Green Tamarind,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Groundnut pods,30,CRP-007B,Groundnut (Pods),Pods in Shell,Common,combined3.csv,VERIFIED,Distinct crop vs marketable product identity
+Groundnut pods,30,CRP-007B,Groundnut (Pods),Pods in Shell,Wet,combined3.csv,VERIFIED,Distinct crop vs marketable product identity
+Guava,90,CRP-192,Guava,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Hari Boot,156,CRP-193,Hari Boot,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Horse Gram,18,CRP-194,Horse Gram,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Jack fruit,88,CRP-195,Jack fruit,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Jaggery,66,CRP-196,Jaggery,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Jowar,6,CRP-107,Jowar,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Jowar,6,CRP-107,Jowar,UNVERIFIED_PRODUCT_FORM,Hybrid,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Jowar,6,CRP-107,Jowar,UNVERIFIED_PRODUCT_FORM,White,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Jowar,6,CRP-107,Jowar,UNVERIFIED_PRODUCT_FORM,Yellow,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Kheera,127,CRP-197,Kheera,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Ladys Finger,112,CRP-198,Ladys Finger,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Lemon,151,CRP-199,Lemon,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Lobha,195,CRP-200,Lobha,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Lobha,195,CRP-200,Lobha,UNVERIFIED_PRODUCT_FORM,Local,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Lobha,195,CRP-200,Lobha,UNVERIFIED_PRODUCT_FORM,Seed,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Maize,5,CRP-003,Maize,Grain,Bilt,combined3.csv,VERIFIED,Distinct crop vs marketable product identity
+Maize,5,CRP-003,Maize,Grain,Common,combined3.csv,VERIFIED,Distinct crop vs marketable product identity
+Maize,5,CRP-003,Maize,Grain,Hybrid New,combined3.csv,VERIFIED,Distinct crop vs marketable product identity
+Maize,5,CRP-003,Maize,Grain,Hybrid Old,combined3.csv,VERIFIED,Distinct crop vs marketable product identity
+Mango,76,CRP-110,Mango,UNVERIFIED_PRODUCT_FORM,Benishan,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Mango,76,CRP-110,Mango,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Mango,76,CRP-110,Mango,UNVERIFIED_PRODUCT_FORM,Himayath,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Mango,76,CRP-110,Mango,UNVERIFIED_PRODUCT_FORM,Neelam,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Mango,76,CRP-110,Mango,UNVERIFIED_PRODUCT_FORM,Rasalu,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Mango,76,CRP-110,Mango,UNVERIFIED_PRODUCT_FORM,Totapari,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Mosambi,77,CRP-201,Mosambi,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Musk Melon,85,CRP-202,Musk Melon,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Nashpati(Pear),201,CRP-203,Nashpati(Pear),UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+NigerSeed,33,CRP-204,NigerSeed,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Onions,55,CRP-205,Onions,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Onions,55,CRP-205,Onions,UNVERIFIED_PRODUCT_FORM,No.I,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Onions,55,CRP-205,Onions,UNVERIFIED_PRODUCT_FORM,No.II,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Orange,79,CRP-116,Orange,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Paddy,1,CRP-001,Paddy (Unhusked),Unhusked Paddy Grain,Common,combined3.csv,VERIFIED,Distinct crop vs marketable product identity
+Paddy,1,CRP-001,Paddy (Unhusked),Unhusked Paddy Grain,Common (1001),combined3.csv,VERIFIED,Distinct crop vs marketable product identity
+Paddy,1,CRP-001,Paddy (Unhusked),Unhusked Paddy Grain,Common (Erramallelu),combined3.csv,VERIFIED,Distinct crop vs marketable product identity
+Paddy,1,CRP-001,Paddy (Unhusked),Unhusked Paddy Grain,Common (HMT),combined3.csv,VERIFIED,Distinct crop vs marketable product identity
+Paddy,1,CRP-001,Paddy (Unhusked),Unhusked Paddy Grain,Common (Hamsa),combined3.csv,VERIFIED,Distinct crop vs marketable product identity
+Paddy,1,CRP-001,Paddy (Unhusked),Unhusked Paddy Grain,Common (MTU 1001),combined3.csv,VERIFIED,Distinct crop vs marketable product identity
+Paddy,1,CRP-001,Paddy (Unhusked),Unhusked Paddy Grain,Common (Swarna),combined3.csv,VERIFIED,Distinct crop vs marketable product identity
+Paddy,1,CRP-001,Paddy (Unhusked),Unhusked Paddy Grain,Common (Tella Mallelu),combined3.csv,VERIFIED,Distinct crop vs marketable product identity
+Paddy,1,CRP-001,Paddy (Unhusked),Unhusked Paddy Grain,Grade-A,combined3.csv,VERIFIED,Distinct crop vs marketable product identity
+Paddy,1,CRP-001,Paddy (Unhusked),Unhusked Paddy Grain,Grade-A (1010),combined3.csv,VERIFIED,Distinct crop vs marketable product identity
+Paddy,1,CRP-001,Paddy (Unhusked),Unhusked Paddy Grain,Grade-A (BPT),combined3.csv,VERIFIED,Distinct crop vs marketable product identity
+Paddy,1,CRP-001,Paddy (Unhusked),Unhusked Paddy Grain,Grade-A (Chittymuthyalu),combined3.csv,VERIFIED,Distinct crop vs marketable product identity
+Paddy,1,CRP-001,Paddy (Unhusked),Unhusked Paddy Grain,Grade-A (Jai Sri Ram),combined3.csv,VERIFIED,Distinct crop vs marketable product identity
+Paddy,1,CRP-001,Paddy (Unhusked),Unhusked Paddy Grain,Grade-A (NLR),combined3.csv,VERIFIED,Distinct crop vs marketable product identity
+Paddy,1,CRP-001,Paddy (Unhusked),Unhusked Paddy Grain,Grade-A (RNR),combined3.csv,VERIFIED,Distinct crop vs marketable product identity
+Paddy,1,CRP-001,Paddy (Unhusked),Unhusked Paddy Grain,Grade-A (Samba Masuri Old),combined3.csv,VERIFIED,Distinct crop vs marketable product identity
+Paddy,1,CRP-001,Paddy (Unhusked),Unhusked Paddy Grain,Grade-A (Samba Masuri),combined3.csv,VERIFIED,Distinct crop vs marketable product identity
+Paddy,1,CRP-001,Paddy (Unhusked),Unhusked Paddy Grain,Grade-A (Sonamasuri),combined3.csv,VERIFIED,Distinct crop vs marketable product identity
+Paddy,1,CRP-001,Paddy (Unhusked),Unhusked Paddy Grain,Grade-A (Vijayamasoori),combined3.csv,VERIFIED,Distinct crop vs marketable product identity
+Paddy,1,CRP-001,Paddy (Unhusked),Unhusked Paddy Grain,Grade-A(IR64),combined3.csv,VERIFIED,Distinct crop vs marketable product identity
+Papaya,89,CRP-123,Papaya,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Pine apple,87,CRP-206,Pine apple,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Plum(Aloobukara),202,CRP-207,Plum(Aloobukara),UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Pomegrenates,82,CRP-208,Pomegrenates,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Potato,105,CRP-126,Potato,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Pumpkin,128,CRP-209,Pumpkin,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Pungam Seed,44,CRP-210,Pungam Seed,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Radish,102,CRP-211,Radish,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Ragi,8,CRP-127,Ragi,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Red Gram,15,CRP-147,Red Gram,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Red Gram,15,CRP-147,Red Gram,UNVERIFIED_PRODUCT_FORM,Hybrid,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Red Gram,15,CRP-147,Red Gram,UNVERIFIED_PRODUCT_FORM,Red,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Red Gram,15,CRP-147,Red Gram,UNVERIFIED_PRODUCT_FORM,Seed,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Red Gram,15,CRP-147,Red Gram,UNVERIFIED_PRODUCT_FORM,White,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Reetha,270,CRP-212,Reetha,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Ribbed Gourd,123,CRP-213,Ribbed Gourd,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Rice,2,CRP-001B,Rice (Milled),Milled Rice (Do NOT equate with Paddy),Common,combined3.csv,VERIFIED,Distinct crop vs marketable product identity
+Safflower,34,CRP-034,Safflower,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Salgam,213,CRP-214,Salgam,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Sapota,84,CRP-215,Sapota,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Snake Gourd,121,CRP-216,Snake Gourd,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Soyabean,75,CRP-036,Soyabean,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Soyabean,75,CRP-036,Soyabean,UNVERIFIED_PRODUCT_FORM,White,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Soyabean,75,CRP-036,Soyabean,UNVERIFIED_PRODUCT_FORM,Yellow,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Subabul,72,CRP-217,Subabul,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Sunflower,69,CRP-132,Sunflower,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Sunhemp Seed,40,CRP-218,Sunhemp Seed,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Sunnhemp,26,CRP-219,Sunnhemp,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Sweet Corn,234,CRP-220,Sweet Corn,UNVERIFIED_PRODUCT_FORM,Local,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Sweet Potato,107,CRP-133,Sweet Potato,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Tamarind,68,CRP-221,Tamarind,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Tamarind,68,CRP-221,Tamarind,UNVERIFIED_PRODUCT_FORM,No.I,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Tamarind,68,CRP-221,Tamarind,UNVERIFIED_PRODUCT_FORM,No.II,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Tamarind Seed,47,CRP-222,Tamarind Seed,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Tamarind Sprout,146,CRP-223,Tamarind Sprout,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Teisel Gourd(Boda Kakarakaya),235,CRP-224,Teisel Gourd(Boda Kakarakaya),UNVERIFIED_PRODUCT_FORM,Local,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Tomato,114,CRP-136,Tomato,UNVERIFIED_PRODUCT_FORM,618,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Tomato,114,CRP-136,Tomato,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Tomato,114,CRP-136,Tomato,UNVERIFIED_PRODUCT_FORM,Hybrid,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Tomato,114,CRP-136,Tomato,UNVERIFIED_PRODUCT_FORM,Local,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Tumeric,57,CRP-225,Tumeric,UNVERIFIED_PRODUCT_FORM,Bulb,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Tumeric,57,CRP-225,Tumeric,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Tumeric,57,CRP-225,Tumeric,UNVERIFIED_PRODUCT_FORM,Finger,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Vegetables(All),222,CRP-226,Vegetables(All),UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Water Melon,86,CRP-227,Water Melon,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Wheat,3,CRP-039,Wheat,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Wheat,3,CRP-039,Wheat,UNVERIFIED_PRODUCT_FORM,Hybir,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Yam,108,CRP-228,Yam,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+mustard,217,CRP-029,mustard,UNVERIFIED_PRODUCT_FORM,Common,combined3.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Arhar/Tur,N/A,CRP-004,Red Gram (Tur/Arhar),Pulse Grain,N/A,crop_yield.csv,VERIFIED,Distinct crop vs marketable product identity
+Bajra,N/A,CRP-089,Bajra,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Banana,N/A,CRP-090,Banana,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Cashewnut,N/A,CRP-096,Cashewnut,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Castor seed,N/A,CRP-097,Castor seed,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Coconut,N/A,CRP-014,Coconut (Count-Reported),Whole Nuts (Count),N/A,crop_yield.csv,VERIFIED,Distinct crop vs marketable product identity
+Coriander,N/A,CRP-099,Coriander,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Cotton(lint),N/A,CRP-002A,Cotton (Lint),Lint Cotton (170kg Bales),N/A,crop_yield.csv,VERIFIED,Distinct crop vs marketable product identity
+Cowpea(Lobia),N/A,CRP-100,Cowpea(Lobia),UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Dry chillies,N/A,CRP-008A,Chillies (Dry),Dry Spice,N/A,crop_yield.csv,VERIFIED,Distinct crop vs marketable product identity
+Garlic,N/A,CRP-103,Garlic,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Ginger,N/A,CRP-104,Ginger,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Gram,N/A,CRP-005,Bengal Gram (Chickpea),Pulse Grain,N/A,crop_yield.csv,VERIFIED,Distinct crop vs marketable product identity
+Groundnut,N/A,CRP-007A,Groundnut (Form Unverified: Pods vs Kernels),UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,UNVERIFIED_PRODUCT_FORM,Distinct crop vs marketable product identity
+Horse-gram,N/A,CRP-106,Horse-gram,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Jowar,N/A,CRP-107,Jowar,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Linseed,N/A,CRP-109,Linseed,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Maize,N/A,CRP-003,Maize,Grain,N/A,crop_yield.csv,VERIFIED,Distinct crop vs marketable product identity
+Masoor,N/A,CRP-111,Masoor,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Mesta,N/A,CRP-112,Mesta,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Moong(Green Gram),N/A,CRP-006,Green Gram (Moong),Pulse Grain,N/A,crop_yield.csv,VERIFIED,Distinct crop vs marketable product identity
+Onion,N/A,CRP-115,Onion,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Other  Rabi pulses,N/A,CRP-117,Other  Rabi pulses,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Other Kharif pulses,N/A,CRP-120,Other Kharif pulses,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Potato,N/A,CRP-126,Potato,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Ragi,N/A,CRP-127,Ragi,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Rapeseed &Mustard,N/A,CRP-128,Rapeseed &Mustard,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Rice,N/A,CRP-001B,Rice (Milled),Milled Rice (Do NOT equate with Paddy),N/A,crop_yield.csv,VERIFIED,Distinct crop vs marketable product identity
+Safflower,N/A,CRP-034,Safflower,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Sesamum,N/A,CRP-130,Sesamum,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Small millets,N/A,CRP-131,Small millets,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Soyabean,N/A,CRP-036,Soyabean,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Sugarcane,N/A,CRP-037,Sugarcane,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Sunflower,N/A,CRP-132,Sunflower,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Sweet potato,N/A,CRP-133,Sweet potato,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Tobacco,N/A,CRP-135,Tobacco,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Turmeric,N/A,CRP-137,Turmeric,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Urad,N/A,CRP-138,Urad,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+Wheat,N/A,CRP-039,Wheat,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity
+other oilseeds,N/A,CRP-142,other oilseeds,UNVERIFIED_PRODUCT_FORM,N/A,crop_yield.csv,PENDING_PRODUCT_FORM_VERIFICATION,Distinct crop vs marketable product identity

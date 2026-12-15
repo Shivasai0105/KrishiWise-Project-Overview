@@ -1,0 +1,4 @@
+Basis,Description,Convertible_Without_Moisture
+DRY_WEIGHT_BASIS,Oven-dry biomass (0% moisture) or standardized air-dry grain (~12-14%),True
+FRESH_WEIGHT_BASIS,As-harvested fresh biomass,False
+UNRESOLVED_WEIGHT_BASIS,"Source omits fresh vs dry basis (e.g. ROT-EV-0022, ROT-EV-0027)",False

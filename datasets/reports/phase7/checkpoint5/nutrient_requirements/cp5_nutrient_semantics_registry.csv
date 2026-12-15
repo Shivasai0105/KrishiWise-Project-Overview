@@ -1,0 +1,18 @@
+Concept,Typical_Units,Definition,Permitted_Downstream_Use,Prohibited_Interpretation
+Crop_Nutrient_Demand,kg/ha,Total seasonal nutrient needed for target yield,CP5/CP6 balance,Do not equate with fertilizer dose
+Total_Crop_Nutrient_Uptake,kg/ha,Total nutrient absorbed by whole plant (above + below ground),CP5 uptake,Do not equate with harvested removal
+Above_Ground_Nutrient_Uptake,kg/ha,Nutrient in grain/economic product + straw/stover,CP5 uptake,Excludes root biomass
+Below_Ground_Nutrient_Uptake,kg/ha,Nutrient retained in roots,CP5 biological reference,Usually unmeasured in field trials
+Harvested_Product_Nutrient_Concentration,% or g/kg,Nutrient concentration in harvested product,CP5 removal calculation,Requires moisture/dry-weight basis
+Harvested_Nutrient_Removal,kg/ha or kg/t,Nutrient permanently exported off-field in harvested product,CP6 residual subtraction,Requires product-form clarity
+Crop_Residue_Nutrient_Concentration,% or g/kg,Nutrient concentration in straw/stover/stalks,CP5/CP6 residue return,Requires fresh vs dry basis
+Residue_Nutrient_Return,kg/ha,Nutrient returned if residues are incorporated (not burned/removed),CP6 scenario-dependent,Not 100% immediately available
+Biological_Nitrogen_Fixation,kg N/ha or % Ndfa,Atmospheric N2 fixed by legume-Rhizobium symbiosis,CP5/CP6 legume credit,Do not assume fixed N credit across all legumes
+Nutrient_Requirement_Per_Unit_Yield,kg/tonne or kg/q,STCR NR coefficient: total nutrient needed per unit economic yield,CP5 STCR,Do not confuse with harvested removal
+Recommended_Fertilizer_Nutrient_Dose,kg N/P2O5/K2O per ha,Extension fertilizer recommendation,CP7 ONLY,NEVER treat as crop uptake or removal
+Fertilizer_Product_Mass,kg urea/DAP/MOP per ha,Physical commercial fertilizer bag weight,CP7 ONLY,Convert using nutrient grade %
+Fertilizer_Equivalent_Nutrient_Contribution,kg N/ha equiv.,Observed fertilizer N saving from organic/residue addition,CP5/CP6 conditional,Not immediate soil-test N
+Soil_Test_Available_Nutrient_Index,kg/ha or mg/kg,"Chemical extractant index (alkaline KMnO4 N, Olsen P, NH4OAc K)",CP6/CP7 soil input,"Method-dependent index, not total stock"
+Total_Soil_Nutrient_Stock,% or mg/kg,Total elemental N/P/K in soil mass,Reference only,Not plant-available
+Mineralized_Nutrient_Quantity,kg/ha/season,Nutrient released from organic matter/residues over time,CP6 dynamic process,"Depends on moisture, temp, C:N"
+Plant_Available_Nutrient_Quantity,kg/ha,Nutrient pool accessible to roots during season,CP6/CP7,Cannot be inferred from total stock alone

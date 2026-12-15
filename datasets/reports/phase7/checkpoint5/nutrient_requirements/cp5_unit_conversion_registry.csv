@@ -1,0 +1,8 @@
+Conversion,Factor,Formula
+P2O5 -> Elemental P,0.4364,P = P2O5 * 0.4364
+Elemental P -> P2O5,2.2914,P2O5 = P * 2.2914
+K2O -> Elemental K,0.8301,K = K2O * 0.8301
+Elemental K -> K2O,1.2046,K2O = K * 1.2046
+kg/acre -> kg/ha,2.47105,kg/ha = kg/acre * 2.47105
+kg/quintal -> kg/tonne,10.0,kg/tonne = kg/quintal * 10
+% -> g/kg,10.0,g/kg = % * 10

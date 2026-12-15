@@ -1,0 +1,11 @@
+Priority_Crop_Name,Canonical_Crop_ID,Canonical_Crop_Name,Scientific_Name,Source_Crop_Labels,Crop_Category,Commodity_Form_Notes,Mapping_Confidence,Permitted_Analytical_Uses
+Paddy,CROP-001,Rice / Paddy,Oryza sativa,Rice (UPAg); Paddy (combined3/Cost/OGD),Cereal,Paddy (raw) vs Milled Rice,HIGH,"Yield, Price, MSP, Cost (keep Paddy != Rice)"
+Maize,CROP-002,Maize,Zea mays,Maize (UPAg/Cost/Market/OGD),Cereal,Grain,HIGH,"Yield, Price, MSP, Cost"
+Cotton,CROP-003,Cotton,Gossypium spp.,Cotton (UPAg bales/Cost/Market Kapas),Fibre Crop,Lint (170kg bales) vs Seed Cotton (Kapas),HIGH,"Yield, Price, MSP, Cost (keep Lint != Kapas)"
+Groundnut,CROP-008,Groundnut,Arachis hypogaea,Groundnut (UPAg/Cost); Groundnut pods/kernel (Market),Oilseed,Pods (unshelled) vs Kernels (shelled),HIGH,"Yield, Price, MSP, Cost (keep Pods != Kernels)"
+Red gram,CROP-004,Tur / Red Gram,Cajanus cajan,Tur (UPAg); Tur (Arhar) (Cost); Red Gram (Market),Pulse,Whole grain vs Arhar Dal,HIGH,"Yield, Price, MSP, Cost"
+Bengal gram,CROP-007,Gram / Bengal Gram,Cicer arietinum,Gram (UPAg/Cost); Bengal Gram (Market),Pulse,Whole grain vs Chana Dal,HIGH,"Yield, Price, MSP, Cost"
+Chillies,CROP-020,Chillies,Capsicum annuum,Chillies (Horticulture); Green vs Dry Chillies (Market),Spice / Vegetable,Green Chillies (fresh) vs Dry Red Chillies (spice),HIGH,"Horticulture Yield + Market Price (no MSP, no TG DES cost)"
+Jowar,CROP-011,Jowar / Sorghum,Sorghum bicolor,Jowar (UPAg/Cost/Market),Cereal,Grain,HIGH,"Yield, Price, MSP, Cost"
+Soybean,CROP-009,Soybean,Glycine max,Soybean (UPAg); Soyabean (Cost/Market),Oilseed,Seed/Bean,HIGH,"Yield, Price, MSP, Cost"
+Turmeric,CROP-021,Turmeric,Curcuma longa,Turmeric (Horticulture/Market),Spice,Raw/boiled finger vs powder,HIGH,"Horticulture Yield + Market Price (no MSP, no TG DES cost)"

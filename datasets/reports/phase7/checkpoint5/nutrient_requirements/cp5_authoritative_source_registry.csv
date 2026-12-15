@@ -1,0 +1,5 @@
+Source_ID,Organization,Title,URL,Geography,Accessibility
+ICAR_IISS_STCR,ICAR-IISS / AICRP-STCR,STCR Targeted Yield Equations & Nutrient Requirement Compendium,https://iiss.icar.gov.in/,National / Multi-state,OFFLINE_SANDBOX_MANUAL_REQUIRED
+PJTAU_DIKSOOCHI,PJTAU,Vyavasaayam Diksoochi / Telangana Soil-Test Crop Recommendations,https://pjtau.edu.in/vyavasaayam-diksoochi/,Telangana,OFFLINE_SANDBOX_MANUAL_REQUIRED
+ICAR_IIRR_NUTRIENT,ICAR-IIRR (Hyderabad),Nutrient Uptake & Removal in Rice-Based Systems,https://www.icar-iirr.org/,Telangana / South India,OFFLINE_SANDBOX_MANUAL_REQUIRED
+ICAR_IIPR_IIOR_CICR,ICAR-IIPR / IIOR / IIMR / CICR / IISR,"Crop-Specific Nutrient Uptake & Removal Tables (Pulses, Oilseeds, Millets, Cotton, Spices)",https://iipr.icar.gov.in/,National,OFFLINE_SANDBOX_MANUAL_REQUIRED

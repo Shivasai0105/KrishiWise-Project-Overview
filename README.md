@@ -1,6 +1,6 @@
 # KrishiWise: A Machine Learning and Deep Learning Framework for Profit-Oriented Crop and Pesticide Recommendation Based on Human-Factor Loss Analysis
 
-> **Documentation-Only Repository Notice:** This private repository contains the consolidated project overview, technical documentation, implementation progress report, and future development roadmap for **KrishiWise**. It is **not** a replacement for the active working implementation repository and does **not** contain raw/processed datasets, DuckDB/SQLite databases, scripts, or trained models.
+> **Curated Project Snapshot Notice:** This private repository contains a **curated, reproducible implementation snapshot** of **KrishiWise**, including non-restricted agricultural datasets, active DuckDB databases, Python implementation scripts (`config.py`, Phases 5–7), active knowledge bases (`CP3 structured_kb_v2_1`, `CP4 structured_kb_v2`, `CP5.1`), authoritative validation reports, and this comprehensive overview. Restricted microdata (NSS 77th Round), copyrighted PDFs, and third-party datasets with unverified redistribution licenses are excluded and documented in [`sharing_manifest.csv`](sharing_manifest.csv) with acquisition instructions.
 >
 > **Snapshot Date:** 2026-12-15 | **Latest Completed Checkpoint:** Phase 7 — Checkpoint 5.1 (`CP5.1`: Nutrient Requirements & Removal Source Discovery; paused for review prior to `CP5.2`) | **Target Geography:** Telangana, India
 
@@ -481,7 +481,7 @@ Completed in Phases 5–6 (`scripts/preprocessing/00..06`, `scripts/integration/
 - **Immutable Raw Preservation:** `92` raw files (`57` root + `35` `Data_in_CSV/`) verified by SHA-256 (`0` modifications).
 - **Canonical Standardization:** `66` district mappings (`33` modern `EXACT_MATCH` + `33` historical/conditional), `445` crop mappings, `8` season mappings (strictly separating agricultural seasons from NSS visit periods), and `10` unit conversion rules.
 - **Data Quality & Quarantine:** `15` formal quality rules separating exact duplicates from conflicting repeated keys (`feature_vector_id`) and unit anomalies.
-- **Feature Engineering (`244` rows in `analytical_feature_registry_final.csv`):** `165` `IMPLEMENTED_FEATURE` + `79` `PRESERVED_PHASE3_REQUIREMENT`, including `>=1`-year and conservative `>=2`-year lagged yield features (`yield_b1_conservative_lag_candidate.parquet`, `19` matched predictors).
+- **Feature Engineering (`243` data rows / `244` CSV lines in `analytical_feature_registry_final.csv`):** `165` `IMPLEMENTED_FEATURE` + `78` `PRESERVED_PHASE3_REQUIREMENT` *(earlier closure summary text noted `244` by counting the CSV header line)*, including `>=1`-year and conservative `>=2`-year lagged yield features (`yield_b1_conservative_lag_candidate.parquet`, `19` matched predictors).
 - **Leakage-Free Splitting (`59,472` manifest rows across `12` partitioned datasets):**
   - **Yield (`B1`, `1997–2011`, `4,734` rows):** Strict chronological split — Train `1997–2006` (`3,341`), Val `2007–2008` (`466`), Test `2009–2011` (`927`). (`B2` conditional 33-district research cohort mirrors `4,734` rows 1:1).
   - **NSS Reported Loss (`2,098` obs / `958` canonical HHs):** Household-grouped split — Train `670` HHs (`1,514` obs), Val `144` HHs (`272` obs), Test `144` HHs (`312` obs) with **`0` household overlap**, inherited by `1,273` non-natural, `2,098` association, and `2,116` partial-cost partitions.
@@ -703,10 +703,41 @@ The deployable software application is scheduled for **Phases 9–10** (`NOT STA
 3. **Dataset & Limitation Audits:** Help verify remaining `CP2A` UPAg unit metadata and `CP2B` 169-yard LGD mappings.
 4. **Phase 8–10 Engineering:** Contribute to ML/DL model experimentation (Phase 8), backend API orchestration (Phase 9), frontend dashboard development (Phase 10), and end-to-end testing (Phase 11).
 
+### How to Set Up and Use This Snapshot
+
+1. **Clone & Create Python Environment (`Python 3.11.5` tested):**
+   ```powershell
+   git clone https://github.com/Shivasai0105/KrishiWise-Project-Overview.git
+   cd KrishiWise-Project-Overview
+   python -m venv .venv
+   .\.venv\Scripts\Activate.ps1
+   pip install -r requirements.txt
+   ```
+2. **Verify Portable Analytical DuckDB:**
+   `datasets/data/analytical/krishiwise_analytical.duckdb` uses local Parquet paths. Rebuild it for your machine without modifying `09c_build_duckdb.py`:
+   ```powershell
+   python datasets/scripts/validation/rebuild_shared_duckdb.py
+   ```
+   This builds the `8` available non-restricted views (`yield_b1_*`, `yield_b2_*`, `regional_soil_context`, `recent_rainfall_context`, `historical_climate_context`) and skips the `4` views whose underlying NSS/experimental Parquets are excluded.
+3. **Run Non-Destructive Evaluator Smoke Tests (CP3 `v2_1` & CP4 `v2`):**
+   - Crop Suitability KB: `datasets/data/knowledge_base/processed/crop_suitability/structured_kb_v2_1/crop_suitability_kb_v2_1.duckdb` (`11` tables; `23` regional, `33` reference-only, `153` missing, `1` quarantined).
+   - Crop Rotation KB: `datasets/data/knowledge_base/processed/crop_rotation/structured_kb_v2/crop_rotation_kb_v2.duckdb` (`19` tables; `13` rules).
+   - Evaluators: `datasets/scripts/phase7/cp3_5_rule_evaluator_v2.py` and `datasets/scripts/phase7/cp4_4_rotation_rule_evaluator.py`.
+4. **Optional External Acquisitions (See `sharing_manifest.csv` for Exact Paths & Hashes):**
+   - **NSS 77th Round Schedule 33.1 (`RESTRICTED`):** Register and download from MoSPI Catalog 157 (`https://microdata.gov.in/NADA/index.php/catalog/157`) into `datasets/Data_in_CSV/` if reproducing `nss_*` Parquets or running full Phase 6 `09_final_validation.py`.
+   - **Agronomic Publications (`RESTRICTED`):** Acquire *Vyavasaya Padipantalu* 2026 issues, ICAR-IISS STCR, PJTAU *Vyavasaayam Diksoochi*, and CIBRC registries locally before continuing `CP5.2`–`CP8`.
+   - **Live OGD API Scripts:** Set `DATA_GOV_API_KEY` in your local environment (never commit `.env` or keys) before running `03_acquire_ogd_crop_production.py` or `08b_cp2b_ogd_historical_acquire_and_compare.py`.
+5. **Continue Current Checkpoint (`CP5.2`):**
+   - Inspect `datasets/PROJECT_STATUS.md` and `datasets/reports/phase7/checkpoint5/nutrient_requirements/cp5_2_extraction_execution_plan.md`. Do **not** re-run completed Phase 6 scripts over approved outputs unless reproducing from a full external dataset copy.
+
 ### Governance Rules
 - All work follows the **checkpoint-wise approval workflow**.
 - Proposed changes to the **original abstract, project modules, 109 parameter definitions, dataset transformations, synthetic data methodology, scientific coefficients, model targets, or approved roadmap** must be reviewed before modifying the working project (`D:/final year project/`).
-- **Note:** This documentation repository contains no executable scripts or datasets; cloning this repo alone will not run the KrishiWise pipeline.
+- **Important Scope Note:** This snapshot is an active research & data-engineering codebase (`Phases 1–6` + `Phase 7 CP1–CP5.1`). Trained ML/DL models (`Phase 8`), backend APIs (`Phase 9`), and frontend UI (`Phase 10`) are **not yet implemented**.
+
+### Updating Future Snapshots
+1. Re-sync only approved new scripts, KBs, non-restricted datasets, and closure reports into `D:/KrishiWise-Project-Overview/`.
+2. Regenerate `sharing_manifest.csv` hashes, update `README.md` progress & snapshot date, run privacy/evaluator checks, and commit explicitly staged files (`git push origin main`).
 
 ---
 

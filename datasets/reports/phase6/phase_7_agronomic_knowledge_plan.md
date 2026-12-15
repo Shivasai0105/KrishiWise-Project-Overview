@@ -1,0 +1,9 @@
+# KrishiWise — Phase 7 Agronomic Knowledge Base Plan (Authoritative)
+
+| Knowledge Domain | Required Fields | Crop & Geo Applicability | Required Units | Authoritative Evidence | Verification Method | Intended Use | Scientific Limitations |
+|---|---|---|---|---|---|---|---|
+| Telangana Crop Suitability | Soil pH, texture, EC, rainfall, temp min/max, drainage | Telangana major crops (Rice, Maize, Cotton, Groundnut, Red/Bengal Gram, Chillies) | pH, mm, degC, dS/m | PJTSAU Package of Practices, ICAR-NBSS&LUP | Cross-check agro-climatic zone thresholds | Rule-based suitability filtering | Regional thresholds != micro-plot precision |
+| Crop Succession & Rotation | Preceding crop, succeeding crop, legume-cereal break, disease break | Telangana Kharif/Rabi rotations | categorical / seasons | PJTSAU Crop Calendar, ICAR-IIFSR | Validate against agronomic rotation constraints | Rotation constraint filter | `Test.csv` `CNext` is NOT authoritative |
+| Nutrient Uptake, Removal & STCR | Crop N/P/K uptake per t yield, STCR target-yield equations, soil test classes | Telangana irrigated & rainfed crops | kg nutrient / tonne yield; kg/ha | ICAR-AICRP STCR, DAFW Soil Health Card | Unit & mass-balance consistency check | Soil-test fertilizer guidance | Experimental `data_core.csv` excluded |
+| Residual Nutrient Balance | Available soil pool, applied N/P/K, crop uptake, removal, BNF, volatilization/leaching | Telangana cropping systems | kg/ha (available N, P2O5, K2O) | ICAR-IISS, PJTSAU nutrient trials | Bounded physical conservation checks | Phase 7/8 scenario calibration | District total N (`g/kg`) incompatible |
+| Pest/Disease & CIBRC IPM | Target pest/disease, crop, CIBRC registered molecule, PHI, ETL, non-chemical IPM | Telangana crops | g/ha or ml/L (label), days (PHI) | CIBRC India official registry, ICAR-NCIPM | Verify active registration status in India | Safe IPM & label-compliant KB | **No pesticide doses extracted in Phase 6** |

@@ -1,0 +1,11 @@
+Provisional_Module,Unique_Conceptual_Parameters,Available,Derivable,Partial,Unverified,Missing,Knowledge-Base Required,Model-Generated,Synthetic-Only
+Cost Estimation,18,3,1,13,0,1,0,0,0
+Crop Recommendation,46,18,2,6,8,7,4,1,0
+Fertilizer & Pesticide Recommendation,20,3,0,0,7,3,7,0,0
+Loss Analysis,22,9,0,6,0,6,0,1,0
+Market Price Prediction,9,2,0,2,4,0,0,1,0
+Natural-Factor Risk,15,13,0,0,0,0,1,1,0
+Profitability Calculation,11,4,1,1,0,0,0,5,0
+Recommendation Engine,6,0,0,0,0,0,1,5,0
+Yield Prediction,33,24,2,3,0,3,0,1,0
+GLOBAL UNIQUE PARAMETERS (Deduplicated Across Modules),109,37,3,24,12,14,10,9,0

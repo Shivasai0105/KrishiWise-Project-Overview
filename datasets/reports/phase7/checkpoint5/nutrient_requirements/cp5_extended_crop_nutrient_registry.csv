@@ -1,0 +1,4 @@
+Extended_ID,Canonical_Crop_ID,Crop_Name,Nutrient_Element,Coverage_Status,Note
+NUT-EXT-01,CROP-005,Moong / Green Gram,N,MEASUREMENT_BASIS_UNRESOLVED,"ROT-EV-0027 (0.72% N green manure, Jun 2026 p.18)"
+NUT-EXT-02,CROP-005,Moong / Green Gram,P,MEASUREMENT_BASIS_UNRESOLVED,"ROT-EV-0027 (0.18% P green manure, Jun 2026 p.18)"
+NUT-EXT-03,CROP-005,Moong / Green Gram,K,MEASUREMENT_BASIS_UNRESOLVED,"ROT-EV-0027 (0.53% K green manure, Jun 2026 p.18)"

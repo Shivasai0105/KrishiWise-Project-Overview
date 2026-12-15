@@ -1,0 +1,5 @@
+Dataset,Contains_Plant_Available,Contains_Uptake_Removal,Limitation
+SHC State NPK Distribution (2026-27),False,False,State-level categorical deficiency % only; cannot reconstruct farm NPK
+District Soil Context (JN-002),False,False,District-level context only; not farm-level soil test
+NSS 77th Round Block 7 Expense,False,False,Chemical fertilizer expenditure (Rs.) only; cannot infer kg NPK without product/price/composition
+Historical Crop Production (OGD/UPAg),False,False,Area/production/yield only; no nutrient measurements

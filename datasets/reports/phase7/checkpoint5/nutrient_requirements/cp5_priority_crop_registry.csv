@@ -1,0 +1,15 @@
+Canonical_Crop_ID,Priority_Crop_Name,Canonical_Crop_Name,Botanical_Family,Scientific_Name,Crop_Group,Commodity_Form_Distinction,Is_Priority_Crop,CP5_Harvested_Product_Form
+CROP-001,Paddy,Rice / Paddy,Poaceae,Oryza sativa,Cereal,Paddy (unmilled grain); excludes milled rice form,True,Paddy (unmilled grain + straw); distinct from milled rice
+CROP-002,Maize,Maize,Poaceae,Zea mays,Cereal,Maize grain; excludes fodder-only corn,True,Maize grain + stover; distinct from green cob / fodder
+CROP-003,Cotton,Cotton,Malvaceae,Gossypium spp.,Fibre,Seed cotton (kapas); excludes lint/seed market split,True,Seed cotton (kapas) + stalks; distinct from lint-only
+CROP-008,Groundnut,Groundnut,Fabaceae,Arachis hypogaea,Oilseed / Legume,Groundnut pods; excludes kernel-only market form,True,Groundnut pods (shell + kernel) + haulms; distinct from kernel-only
+CROP-004,Red gram,Tur / Red Gram,Fabaceae,Cajanus cajan,Pulse / Legume,Red gram (Tur/Arhar) whole crop,True,Red gram grain + stalks
+CROP-007,Bengal gram,Gram / Bengal Gram,Fabaceae,Cicer arietinum,Pulse / Legume,Bengal gram (Chickpea) whole crop,True,Bengal gram grain + haulm
+CROP-020,Chillies,Chillies,Solanaceae,Capsicum annuum,Spice / Vegetable,Chillies (green/dry treated as single crop identity),True,Dry chillies vs fresh green chillies (keep distinct)
+CROP-011,Jowar,Jowar / Sorghum,Poaceae,Sorghum bicolor,Cereal / Millet,Jowar (Sorghum),True,Grain Jowar + stover; distinct from fodder Jowar
+CROP-009,Soybean,Soybean,Fabaceae,Glycine max,Oilseed / Legume,Soybean,True,Soybean seed + haulm
+CROP-021,Turmeric,Turmeric,Zingiberaceae,Curcuma longa,Spice / Rhizome,Turmeric (fresh/cured treated as single crop identity),True,Fresh rhizome vs dry/cured Turmeric (keep distinct)
+CROP-005,Moong / Green Gram,Moong / Green Gram,Fabaceae,Verified in CP2F,Pulse / Oilseed (Extended),CP2F canonical identity,False,Green gram grain vs green manure biomass
+CROP-006,Urad / Black Gram,Urad / Black Gram,Fabaceae,Verified in CP2F,Pulse / Oilseed (Extended),CP2F canonical identity,False,Black gram grain + haulm
+CROP-010,Sesamum,Sesamum,Pedaliaceae,Verified in CP2F,Pulse / Oilseed (Extended),CP2F canonical identity,False,Sesamum seed + stalk
+CROP-012,Sunflower,Sunflower,Asteraceae,Verified in CP2F,Pulse / Oilseed (Extended),CP2F canonical identity,False,Sunflower seed + stalk

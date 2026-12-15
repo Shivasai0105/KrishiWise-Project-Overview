@@ -1,0 +1,110 @@
+Parameter_ID,Parameter_Name,Module,Previous_Availability,New_Availability,Supporting_Sources,Verification_Status,Target_Downstream_Checkpoint
+PRM-001,Household Identifier,Loss Analysis,Available observed values,Available observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-002,Experimental Farm Identifier,Crop Recommendation,Conditional observed values,Conditional observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-003,State Name / Code,Crop Recommendation,Available observed values,Available observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-004,District Name / LGD Key,Crop Recommendation,Available observed values,Available observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-005,Mandal / Sub-District,Crop Recommendation,Farmer-provided inputs,Farmer-provided inputs,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-006,District Centroid Latitude,Natural-Factor Risk,Regional context,Regional context,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-007,District Centroid Longitude,Natural-Factor Risk,Regional context,Regional context,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-008,Market Yard / AMC Location,Market Price Prediction,Conditional observed values,Conditional observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-009,Agricultural Year,Crop Recommendation,Available observed values,Available observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-010,Agricultural Season,Crop Recommendation,Available observed values,Available observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-011,Sowing Date,Crop Recommendation,Farmer-provided inputs,Farmer-provided inputs,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-012,Harvesting Date,Yield Prediction,Available observed values,Available observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-013,Crop Duration,Crop Recommendation,Derived information,Derived information,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-014,Previous Crop,Crop Recommendation,Farmer-provided inputs,Farmer-provided inputs,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-015,Current / Cultivated Crop,Crop Recommendation,Available observed values,Available observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-016,Observed Succeeding Crop,Crop Recommendation,Conditional observed values,Conditional observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-017,Agronomic Crop Suitability,Crop Recommendation,Knowledge-base requirements,Knowledge-base requirements,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-018,Crop Rotation Compatibility,Crop Recommendation,Knowledge-base requirements,Knowledge-base requirements,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-019,Final Recommended Crop,Recommendation Engine,Future model outputs,Future model outputs,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-020,Cultivated Area (District),Yield Prediction,Available observed values,Available observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-021,Soil Type (Categorical),Crop Recommendation,Conditional observed values,Conditional observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-022,Soil Clay Percentage,Crop Recommendation,Regional context,Regional context,soil_features_district.csv (33 modern LGD) + CP2E,MODERN_33_DIST_COMPATIBLE_WITH_UPAG; JN002_PROHIBITED,CP5_STCR_KB
+PRM-023,Soil Sand Percentage,Crop Recommendation,Regional context,Regional context,soil_features_district.csv (33 modern LGD) + CP2E,MODERN_33_DIST_COMPATIBLE_WITH_UPAG; JN002_PROHIBITED,CP5_STCR_KB
+PRM-024,Soil Silt Percentage,Crop Recommendation,Regional context,Regional context,soil_features_district.csv (33 modern LGD) + CP2E,MODERN_33_DIST_COMPATIBLE_WITH_UPAG; JN002_PROHIBITED,CP5_STCR_KB
+PRM-025,Soil pH,Crop Recommendation,Regional context,Regional context,soil_features_district.csv (33 modern LGD) + CP2E,MODERN_33_DIST_COMPATIBLE_WITH_UPAG; JN002_PROHIBITED,CP5_STCR_KB
+PRM-026,Soil Organic Carbon (SOC),Crop Recommendation,Regional context,Regional context,soil_features_district.csv (33 modern LGD) + CP2E,MODERN_33_DIST_COMPATIBLE_WITH_UPAG; JN002_PROHIBITED,CP5_STCR_KB
+PRM-027,Cation Exchange Capacity (CEC),Crop Recommendation,Regional context,Regional context,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-028,Soil Bulk Density,Crop Recommendation,Regional context,Regional context,soil_features_district.csv (33 modern LGD) + CP2E,MODERN_33_DIST_COMPATIBLE_WITH_UPAG; JN002_PROHIBITED,CP5_STCR_KB
+PRM-029,District Total Nitrogen (N),Crop Recommendation,Regional context,Regional context,soil_features_district.csv (33 modern LGD) + CP2E,MODERN_33_DIST_COMPATIBLE_WITH_UPAG; JN002_PROHIBITED,CP5_STCR_KB
+PRM-030,State-Level NPK Deficiency Distribution (SHC 2026-27),Crop Recommendation,Regional context,Regional context,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-031,Farm Plant-Available Nitrogen (N),Crop Recommendation,Farmer-provided inputs,Farmer-provided inputs,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-032,Farm Plant-Available Phosphorus (P),Crop Recommendation,Farmer-provided inputs,Farmer-provided inputs,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-033,Farm Plant-Available Potassium (K),Crop Recommendation,Farmer-provided inputs,Farmer-provided inputs,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-034,Exchangeable Potassium (K),Crop Recommendation,Conditional observed values,Conditional observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-035,Soil Zinc (Zn),Crop Recommendation,Conditional observed values,Conditional observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-036,Soil Iron (Fe),Crop Recommendation,Conditional observed values,Conditional observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-037,Soil Copper (Cu),Crop Recommendation,Conditional observed values,Conditional observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-038,Soil Manganese (Mn),Crop Recommendation,Conditional observed values,Conditional observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-039,Soil Boron (B),Crop Recommendation,Conditional observed values,Conditional observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-040,Soil Sulphur (S),Crop Recommendation,Conditional observed values,Conditional observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-041,Post-Harvest Residual Nitrogen,Crop Recommendation,Scenario-only information,Scenario-only information,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP10_SCENARIOS
+PRM-042,Post-Harvest Residual Phosphorus,Crop Recommendation,Scenario-only information,Scenario-only information,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP10_SCENARIOS
+PRM-043,Post-Harvest Residual Potassium,Crop Recommendation,Scenario-only information,Scenario-only information,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP10_SCENARIOS
+PRM-044,Seasonal Rainfall,Crop Recommendation,Regional context,Regional context,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-045,Daily Actual Rainfall (IMD),Natural-Factor Risk,Regional context,Regional context,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-046,Daily Normal Rainfall (IMD),Natural-Factor Risk,Regional context,Regional context,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-047,Daily Rainfall Departure (%),Natural-Factor Risk,Regional context,Regional context,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-048,Mean Temperature,Crop Recommendation,Regional context,Regional context,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-049,Maximum Temperature,Natural-Factor Risk,Regional context,Regional context,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-050,Minimum Temperature,Natural-Factor Risk,Regional context,Regional context,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-051,Relative Humidity,Crop Recommendation,Regional context,Regional context,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-052,Solar Radiation,Yield Prediction,Regional context,Regional context,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-053,Wind Speed,Yield Prediction,Regional context,Regional context,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-054,Irrigation Status,Loss Analysis,Farmer-provided inputs,Farmer-provided inputs,SRC-CP2D-NSS (Schedule 33.1 official codebooks resolved),CODEBOOK_VERIFIED_CP2D,CP8_CODEBOOK_CLOSURE
+PRM-055,Irrigation Source,Loss Analysis,Farmer-provided inputs,Farmer-provided inputs,SRC-CP2D-NSS (Schedule 33.1 official codebooks resolved),CODEBOOK_VERIFIED_CP2D,CP8_CODEBOOK_CLOSURE
+PRM-056,Irrigation Frequency,Yield Prediction,Farmer-provided inputs,Farmer-provided inputs,SRC-CP2D-NSS (Schedule 33.1 official codebooks resolved),CODEBOOK_VERIFIED_CP2D,CP8_CODEBOOK_CLOSURE
+PRM-057,Irrigation Quantity Applied,Yield Prediction,Farmer-provided inputs,Farmer-provided inputs,SRC-CP2D-NSS (Schedule 33.1 official codebooks resolved),CODEBOOK_VERIFIED_CP2D,CP8_CODEBOOK_CLOSURE
+PRM-058,Crop Water Requirement,Crop Recommendation,Knowledge-base requirements,Knowledge-base requirements,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-059,Seed Rate,Cost Estimation,Farmer-provided inputs,Farmer-provided inputs,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-060,Actual Fertilizer Quantity Applied,Yield Prediction,Farmer-provided inputs,Farmer-provided inputs,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-061,Recommended Fertilizer Type (KB),Fertilizer & Pesticide Recommendation,Knowledge-base requirements,Knowledge-base requirements,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-062,Recommended Fertilizer Dosage (KB),Fertilizer & Pesticide Recommendation,Knowledge-base requirements,Knowledge-base requirements,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-063,Recommended Fertilizer Timing (KB),Fertilizer & Pesticide Recommendation,Knowledge-base requirements,Knowledge-base requirements,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-064,Actual Pesticide Quantity Applied,Loss Analysis,Farmer-provided inputs,Farmer-provided inputs,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-065,Recommended Pesticide Type (KB),Fertilizer & Pesticide Recommendation,Knowledge-base requirements,Knowledge-base requirements,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-066,Recommended Pesticide Dosage (KB),Fertilizer & Pesticide Recommendation,Knowledge-base requirements,Knowledge-base requirements,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-067,Recommended Pesticide Timing (KB),Fertilizer & Pesticide Recommendation,Knowledge-base requirements,Knowledge-base requirements,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-068,Pest & Disease Loss Indicator,Loss Analysis,Available observed values,Available observed values,SRC-CP2D-NSS (Schedule 33.1 official codebooks resolved),CODEBOOK_VERIFIED_CP2D,CP8_CODEBOOK_CLOSURE
+PRM-069,Input Procurement Source,Loss Analysis,Conditional observed values,Conditional observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-070,Input Quality / Adequacy Code,Loss Analysis,Conditional observed values,Conditional observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-071,Crop Production Quantity,Yield Prediction,Available observed values,Available observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-072,Historical Lagged Crop Yield,Yield Prediction,Derived information,Derived information,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-073,Expected Crop Yield,Yield Prediction,Future model outputs,Future model outputs,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-074,Actual Crop Yield,Yield Prediction,Conditional observed values,Conditional observed values,"SRC-CP2A-UPAG (3,553 specific seasonal) + SRC-CP2F-HORT (20,672 dist)",MODERN_APY_ACQUIRED_PENDING_OFFICIAL_UNIT_META,CP11_INTEGRATION
+PRM-075,Crop Loss Occurrence,Loss Analysis,Available observed values,Available observed values,SRC-CP2D-NSS (Schedule 33.1 official codebooks resolved),CODEBOOK_VERIFIED_CP2D,CP8_CODEBOOK_CLOSURE
+PRM-076,Reported Cause of Crop Loss,Loss Analysis,Available observed values,Available observed values,SRC-CP2D-NSS (Schedule 33.1 official codebooks resolved),CODEBOOK_VERIFIED_CP2D,CP8_CODEBOOK_CLOSURE
+PRM-077,Crop Loss Quantity,Loss Analysis,Missing information,Missing information,SRC-CP2D-NSS (Schedule 33.1 official codebooks resolved),CODEBOOK_VERIFIED_CP2D,CP8_CODEBOOK_CLOSURE
+PRM-078,Crop Loss Percentage,Loss Analysis,Missing information,Missing information,SRC-CP2D-NSS (Schedule 33.1 official codebooks resolved),CODEBOOK_VERIFIED_CP2D,CP8_CODEBOOK_CLOSURE
+PRM-079,Avoidable Crop Loss,Loss Analysis,Scientifically unsupported information,Scientifically unsupported information,Phase 6 Handover,RETAINED_NULL_SCIENTIFICALLY_UNSUPPORTED,PERMANENT_EXCLUSION
+PRM-080,Confirmed Human Error Label,Loss Analysis,Scientifically unsupported information,Scientifically unsupported information,Phase 6 Handover,RETAINED_NULL_SCIENTIFICALLY_UNSUPPORTED,PERMANENT_EXCLUSION
+PRM-081,Natural-Factor Risk Score,Natural-Factor Risk,Future model outputs,Future model outputs,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-082,Management-Related Risk Score,Loss Analysis,Future model outputs,Future model outputs,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-083,Seed Expense,Cost Estimation,Conditional observed values,Conditional observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-084,Chemical Fertilizer Expense,Cost Estimation,Conditional observed values,Conditional observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-085,Manure Expense,Cost Estimation,Conditional observed values,Conditional observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-086,Plant Protection (Pesticide) Expense,Cost Estimation,Conditional observed values,Conditional observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-087,Human Labour Expense,Cost Estimation,Conditional observed values,Conditional observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-088,Animal Labour Expense,Cost Estimation,Conditional observed values,Conditional observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-089,Machinery Hire Expense,Cost Estimation,Conditional observed values,Conditional observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-090,Irrigation Expense,Cost Estimation,Conditional observed values,Conditional observed values,SRC-CP2D-NSS (Schedule 33.1 official codebooks resolved),CODEBOOK_VERIFIED_CP2D,CP8_CODEBOOK_CLOSURE
+PRM-091,Land Lease Rent Expense,Cost Estimation,Conditional observed values,Conditional observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-092,Interest Expense,Cost Estimation,Conditional observed values,Conditional observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-093,Other Cultivation Expenses,Cost Estimation,Conditional observed values,Conditional observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-094,Total Paid-Out vs. Comprehensive Cost,Cost Estimation,Conditional observed values,Conditional observed values,"SRC-CP2C-COST (41 TG DES rows 2018-22) + NSS Block 7 (2,114)",UPGRADED_STATE_NOMINAL_BENCHMARK_2018_22,CP11_INTEGRATION
+PRM-095,Commodity Variety,Market Price Prediction,Available observed values,Available observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-096,Market Arrivals,Market Price Prediction,Conditional observed values,Conditional observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-097,Minimum Market Price,Market Price Prediction,Conditional observed values,Conditional observed values,"SRC-CP2B-OGD-HIST (79,616) + combined3 (405,171)",MODAL_PRICE_RS_QTL_VERIFIED_ON_SAMPLE; ARRIVALS_UNRESOLVED,CP11_INTEGRATION
+PRM-098,Maximum Market Price,Market Price Prediction,Conditional observed values,Conditional observed values,"SRC-CP2B-OGD-HIST (79,616) + combined3 (405,171)",MODAL_PRICE_RS_QTL_VERIFIED_ON_SAMPLE; ARRIVALS_UNRESOLVED,CP11_INTEGRATION
+PRM-099,Modal Market Price,Market Price Prediction,Conditional observed values,Conditional observed values,"SRC-CP2B-OGD-HIST (79,616) + combined3 (405,171)",MODAL_PRICE_RS_QTL_VERIFIED_ON_SAMPLE; ARRIVALS_UNRESOLVED,CP11_INTEGRATION
+PRM-100,Predicted Selling Price,Market Price Prediction,Future model outputs,Future model outputs,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-101,Realized Selling Price (NSS),Market Price Prediction,Conditional observed values,Conditional observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-102,Actual Realized Revenue (NSS),Profitability Calculation,Available observed values,Available observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-103,Expected Production (Quintals),Profitability Calculation,Future model outputs,Future model outputs,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-104,Expected Revenue (INR),Profitability Calculation,Future model outputs,Future model outputs,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-105,Expected Profit (INR),Profitability Calculation,Future model outputs,Future model outputs,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-106,Prediction Uncertainty & Data Warnings,Recommendation Engine,Future model outputs,Future model outputs,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-107,Technical Advice Access & Adoption,Loss Analysis,Conditional observed values,Conditional observed values,SRC-CP2D-NSS (Schedule 33.1 official codebooks resolved),CODEBOOK_VERIFIED_CP2D,CP8_CODEBOOK_CLOSURE
+PRM-108,Validated Agronomic Knowledge Base,Fertilizer & Pesticide Recommendation,Knowledge-base requirements,Knowledge-base requirements,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+
+PRM-109,NSS Survey Weights (MLT & NSC),Loss Analysis,Conditional observed values,Conditional observed values,Phase 6 Handover,UNCHANGED_FROM_PHASE6,CP3+

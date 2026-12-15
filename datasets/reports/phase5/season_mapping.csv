@@ -1,0 +1,9 @@
+Original_Season_Label,Standardized_Season_ID,Standardized_Season_Name,Typical_Months,Year_Convention,Period_Type,Source_Datasets,Mapping_Status
+Kharif,SEA-01,Kharif,Jun - Oct (Monsoon),Agricultural Year (Jul-Jun),Crop Season,Indian_crop; crop_long; climate_features; Test.csv,VERIFIED
+Rabi,SEA-02,Rabi,Nov - Mar (Post-Monsoon/Winter),Agricultural Year (Jul-Jun),Crop Season,Indian_crop; crop_long; climate_features; Test.csv,VERIFIED
+Summer,SEA-03,Summer / Zaid,Mar - Jun,Agricultural Year (Jul-Jun),Crop Season,Indian_crop; crop_yield.csv,VERIFIED
+Whole Year,SEA-04,Whole Year / Annual,Jul - Jun (Full Year),Agricultural Year,Annual Crop Season,Indian_crop; crop_yield.csv,VERIFIED
+Autumn,SEA-05,Autumn (Early Kharif),May - Sep,Agricultural Year,Crop Season,Indian_crop_production_yield_dataset.csv,VERIFIED
+Winter,SEA-06,Winter (Rabi overlap),Nov - Feb,Agricultural Year,Crop Season,Indian_crop_production_yield_dataset.csv,VERIFIED
+visitNo = 1 (Jul-Dec 2018),REF-NSS-V1,NSS Visit 1 Reference Period (NOT Kharif),Jul - Dec 2018,2018-19 Survey Year,Survey Reference Period,Data_in_CSV (NSS 77th),VERIFIED (Do NOT equate with Kharif)
+visitNo = 2 (Jan-Jun 2019),REF-NSS-V2,NSS Visit 2 Reference Period (NOT Rabi),Jan - Jun 2019,2018-19 Survey Year,Survey Reference Period,Data_in_CSV (NSS 77th),VERIFIED (Do NOT equate with Rabi)

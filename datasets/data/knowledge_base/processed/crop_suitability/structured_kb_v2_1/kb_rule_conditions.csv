@@ -1,0 +1,19 @@
+Condition_ID,Rule_ID,Branch_Key,Condition_Label,Threshold_Min,Threshold_Max,Window_Start_MMDD,Window_End_MMDD,Unit
+CND-0001,RULE-0001,light,Light soil >= 50 mm,50.0,60.0,,,mm
+CND-0002,RULE-0001,heavy,Heavy soil >= 60 mm,60.0,75.0,,,mm
+CND-0003,RULE-0002,long,Long duration nursery May 20-Jun 20,,,05-20,06-20,MM-DD
+CND-0004,RULE-0002,medium,Medium duration nursery Jun 20-Jul 31,,,06-20,07-31,MM-DD
+CND-0005,RULE-0002,short,Short duration nursery Jun 20-Jul 31,,,06-20,07-31,MM-DD
+CND-0006,RULE-0003,normal,Optimum Kharif Maize Jun 15-Jul 15,,,06-15,07-15,MM-DD
+CND-0007,RULE-0003,delayed_monsoon,Delayed monsoon Maize Jul 16-Jul 31,,,07-16,07-31,MM-DD
+CND-0008,RULE-0004,normal,Optimum Kharif Red gram Jun 15-Jul 15,,,06-15,07-15,MM-DD
+CND-0009,RULE-0005,awd_saline,No AWD in saline/alkaline or canal/ayacut,,,,,Categorical
+CND-0010,RULE-0006,normal,Optimum Rabi Maize Oct 15-Nov 15,,,10-15,11-15,MM-DD
+CND-0011,RULE-0006,rice_fallow_late,Late rice-fallow Maize Nov 16-Nov 30,,,11-16,11-30,MM-DD
+CND-0012,RULE-0007,water_avail,Adequate irrigation water for Yasangi paddy,,,,,Categorical
+CND-0013,RULE-0008,saline_drain,Exclude saline/alkaline or waterlogged soils,,,,,Categorical
+CND-0014,RULE-0009,normal,Kharif Rainfed Jowar Jun 08-Jul 15,,,06-08,07-15,MM-DD
+CND-0015,RULE-0010,water_mm,Jowar crop water 450-600 mm,450.0,600.0,,,mm
+CND-0016,RULE-0011,normal,Rabi Red gram Sep 15-Oct 15,,,09-15,10-15,MM-DD
+CND-0017,RULE-0012,normal,Rabi Groundnut Sep 01-Nov 30,,,09-01,11-30,MM-DD
+CND-0018,RULE-0013,normal,Rabi Bengal gram Oct 01-Nov 15,,,10-01,11-15,MM-DD

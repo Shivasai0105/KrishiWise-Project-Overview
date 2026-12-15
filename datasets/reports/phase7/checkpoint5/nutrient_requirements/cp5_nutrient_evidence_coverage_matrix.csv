@@ -1,0 +1,31 @@
+Core_Pair_ID,Canonical_Crop_ID,Crop_Name,Nutrient_Element,Coverage_Status,Note
+NUT-CORE-01,CROP-001,Paddy,N,MEASUREMENT_BASIS_UNRESOLVED,ROT-EV-0022 (10 t/ha paddy straw -> 40 kg N/ha equiv.) + TNAU E3 STCR; Feb p.22 & Sep p.36 pending
+NUT-CORE-02,CROP-001,Paddy,P,SUPPORTING_NON_REGIONAL_EVIDENCE,TNAU E3 STCR/fertilizer pages located (non-regional); Telangana uptake/removal pending CP5.2
+NUT-CORE-03,CROP-001,Paddy,K,SUPPORTING_NON_REGIONAL_EVIDENCE,TNAU E3 STCR/fertilizer pages located (non-regional); Telangana uptake/removal pending CP5.2
+NUT-CORE-04,CROP-002,Maize,N,SUPPORTING_NON_REGIONAL_EVIDENCE,TNAU E3 STCR/fertilizer pages located (non-regional); Telangana uptake/removal pending CP5.2
+NUT-CORE-05,CROP-002,Maize,P,SUPPORTING_NON_REGIONAL_EVIDENCE,TNAU E3 STCR/fertilizer pages located (non-regional); Telangana uptake/removal pending CP5.2
+NUT-CORE-06,CROP-002,Maize,K,SUPPORTING_NON_REGIONAL_EVIDENCE,TNAU E3 STCR/fertilizer pages located (non-regional); Telangana uptake/removal pending CP5.2
+NUT-CORE-07,CROP-003,Cotton,N,SUPPORTING_NON_REGIONAL_EVIDENCE,TNAU E3 STCR/fertilizer pages located (non-regional); Telangana uptake/removal pending CP5.2
+NUT-CORE-08,CROP-003,Cotton,P,SUPPORTING_NON_REGIONAL_EVIDENCE,TNAU E3 STCR/fertilizer pages located (non-regional); Telangana uptake/removal pending CP5.2
+NUT-CORE-09,CROP-003,Cotton,K,SUPPORTING_NON_REGIONAL_EVIDENCE,TNAU E3 STCR/fertilizer pages located (non-regional); Telangana uptake/removal pending CP5.2
+NUT-CORE-10,CROP-008,Groundnut,N,SUPPORTING_NON_REGIONAL_EVIDENCE,TNAU E3 STCR/fertilizer pages located (non-regional); Telangana uptake/removal pending CP5.2
+NUT-CORE-11,CROP-008,Groundnut,P,SUPPORTING_NON_REGIONAL_EVIDENCE,TNAU E3 STCR/fertilizer pages located (non-regional); Telangana uptake/removal pending CP5.2
+NUT-CORE-12,CROP-008,Groundnut,K,SUPPORTING_NON_REGIONAL_EVIDENCE,TNAU E3 STCR/fertilizer pages located (non-regional); Telangana uptake/removal pending CP5.2
+NUT-CORE-13,CROP-004,Red gram,N,SUPPORTING_NON_REGIONAL_EVIDENCE,TNAU E3 STCR/fertilizer pages located (non-regional); Telangana uptake/removal pending CP5.2
+NUT-CORE-14,CROP-004,Red gram,P,SUPPORTING_NON_REGIONAL_EVIDENCE,TNAU E3 STCR/fertilizer pages located (non-regional); Telangana uptake/removal pending CP5.2
+NUT-CORE-15,CROP-004,Red gram,K,SUPPORTING_NON_REGIONAL_EVIDENCE,TNAU E3 STCR/fertilizer pages located (non-regional); Telangana uptake/removal pending CP5.2
+NUT-CORE-16,CROP-007,Bengal gram,N,SUPPORTING_NON_REGIONAL_EVIDENCE,TNAU E3 STCR/fertilizer pages located (non-regional); Telangana uptake/removal pending CP5.2
+NUT-CORE-17,CROP-007,Bengal gram,P,SUPPORTING_NON_REGIONAL_EVIDENCE,TNAU E3 STCR/fertilizer pages located (non-regional); Telangana uptake/removal pending CP5.2
+NUT-CORE-18,CROP-007,Bengal gram,K,SUPPORTING_NON_REGIONAL_EVIDENCE,TNAU E3 STCR/fertilizer pages located (non-regional); Telangana uptake/removal pending CP5.2
+NUT-CORE-19,CROP-020,Chillies,N,SUPPORTING_NON_REGIONAL_EVIDENCE,TNAU Horticulture E3 located; Telangana uptake/removal pending
+NUT-CORE-20,CROP-020,Chillies,P,SUPPORTING_NON_REGIONAL_EVIDENCE,TNAU Horticulture E3 located; Telangana uptake/removal pending
+NUT-CORE-21,CROP-020,Chillies,K,SUPPORTING_NON_REGIONAL_EVIDENCE,TNAU Horticulture E3 located; Telangana uptake/removal pending
+NUT-CORE-22,CROP-011,Jowar,N,SUPPORTING_NON_REGIONAL_EVIDENCE,TNAU E3 STCR/fertilizer pages located (non-regional); Telangana uptake/removal pending CP5.2
+NUT-CORE-23,CROP-011,Jowar,P,SUPPORTING_NON_REGIONAL_EVIDENCE,TNAU E3 STCR/fertilizer pages located (non-regional); Telangana uptake/removal pending CP5.2
+NUT-CORE-24,CROP-011,Jowar,K,SUPPORTING_NON_REGIONAL_EVIDENCE,TNAU E3 STCR/fertilizer pages located (non-regional); Telangana uptake/removal pending CP5.2
+NUT-CORE-25,CROP-009,Soybean,N,NOT_YET_LOCATED,TNAU E3 STCR/fertilizer pages located (non-regional); Telangana uptake/removal pending CP5.2
+NUT-CORE-26,CROP-009,Soybean,P,NOT_YET_LOCATED,TNAU E3 STCR/fertilizer pages located (non-regional); Telangana uptake/removal pending CP5.2
+NUT-CORE-27,CROP-009,Soybean,K,NOT_YET_LOCATED,TNAU E3 STCR/fertilizer pages located (non-regional); Telangana uptake/removal pending CP5.2
+NUT-CORE-28,CROP-021,Turmeric,N,SUPPORTING_NON_REGIONAL_EVIDENCE,TNAU Horticulture E3 located; Telangana uptake/removal pending
+NUT-CORE-29,CROP-021,Turmeric,P,SUPPORTING_NON_REGIONAL_EVIDENCE,TNAU Horticulture E3 located; Telangana uptake/removal pending
+NUT-CORE-30,CROP-021,Turmeric,K,SUPPORTING_NON_REGIONAL_EVIDENCE,TNAU Horticulture E3 located; Telangana uptake/removal pending

@@ -1,0 +1,17 @@
+Parameter_ID,Parameter_Name,Module,CP5_Role
+PRM-026,Soil Organic Carbon (SOC),Crop Recommendation,FARM_SOIL_NUTRIENT_INPUT
+PRM-029,District Total Nitrogen (N),Crop Recommendation,REGIONAL_SOIL_OR_MICRONUTRIENT_CONTEXT
+PRM-030,State-Level NPK Deficiency Distribution (SHC 2026-27),Crop Recommendation,REGIONAL_SOIL_OR_MICRONUTRIENT_CONTEXT
+PRM-031,Farm Plant-Available Nitrogen (N),Crop Recommendation,FARM_SOIL_NUTRIENT_INPUT
+PRM-032,Farm Plant-Available Phosphorus (P),Crop Recommendation,FARM_SOIL_NUTRIENT_INPUT
+PRM-033,Farm Plant-Available Potassium (K),Crop Recommendation,FARM_SOIL_NUTRIENT_INPUT
+PRM-034,Exchangeable Potassium (K),Crop Recommendation,FARM_SOIL_NUTRIENT_INPUT
+PRM-035,Soil Zinc (Zn),Crop Recommendation,REGIONAL_SOIL_OR_MICRONUTRIENT_CONTEXT
+PRM-036,Soil Iron (Fe),Crop Recommendation,REGIONAL_SOIL_OR_MICRONUTRIENT_CONTEXT
+PRM-037,Soil Copper (Cu),Crop Recommendation,REGIONAL_SOIL_OR_MICRONUTRIENT_CONTEXT
+PRM-038,Soil Manganese (Mn),Crop Recommendation,REGIONAL_SOIL_OR_MICRONUTRIENT_CONTEXT
+PRM-039,Soil Boron (B),Crop Recommendation,REGIONAL_SOIL_OR_MICRONUTRIENT_CONTEXT
+PRM-040,Soil Sulphur (S),Crop Recommendation,REGIONAL_SOIL_OR_MICRONUTRIENT_CONTEXT
+PRM-041,Post-Harvest Residual Nitrogen,Crop Recommendation,DOWNSTREAM_CP6_RESIDUAL_TARGET
+PRM-042,Post-Harvest Residual Phosphorus,Crop Recommendation,DOWNSTREAM_CP6_RESIDUAL_TARGET
+PRM-043,Post-Harvest Residual Potassium,Crop Recommendation,DOWNSTREAM_CP6_RESIDUAL_TARGET

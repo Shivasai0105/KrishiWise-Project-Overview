@@ -1,0 +1,10 @@
+Stage_ID,Rotation_Sequence_ID,Stage_Order,Crop_or_LandUse_ID,Stage_Role,Season
+STG-0001,ROT-SEQ-0001,1,CROP-005,Commercial/Pre-Kharif Pulse,Pre-Kharif
+STG-0002,ROT-SEQ-0001,2,CROP-001,Commercial Cereal,Kharif
+STG-0003,ROT-SEQ-0001,3,CROP-010,Commercial Oilseed,Rabi/Summer
+STG-0004,ROT-SEQ-0002,1,CROP-005,Commercial Pulse,Kharif
+STG-0005,ROT-SEQ-0002,2,CROP-002,Commercial Cereal,Rabi
+STG-0006,ROT-SEQ-0002,3,CROP-008,Commercial Oilseed,Summer
+STG-0007,ROT-SEQ-0003,1,CROP-001,Commercial Cereal,Kharif
+STG-0008,ROT-SEQ-0003,2,CROP-001,Commercial Cereal,Rabi
+STG-0009,ROT-SEQ-0003,3,FALLOW,Fallow / Sesbania Weed Control (Non-Commercial),Summer

@@ -1,0 +1,14 @@
+Condition_ID,Rotation_Rule_ID,Evaluation_Mode,Required_Inputs,Expected_Condition,Variety_Restriction
+ROT-CND-0001,ROT-RULE-0001,LIMITED_YASANGI_WATER,yasangi_water_availability,Limited Yasangi water,General
+ROT-CND-0002,ROT-RULE-0002,LIMITED_YASANGI_WATER,yasangi_water_availability,Limited Yasangi water,General
+ROT-CND-0003,ROT-RULE-0003,POST_COTTON_IRRIGATED,post_cotton_irrigation_available,Post-cotton irrigation available,General
+ROT-CND-0004,ROT-RULE-0004,POST_COTTON_IRRIGATED,post_cotton_irrigation_available,Post-cotton irrigation/moisture available,General
+ROT-CND-0005,ROT-RULE-0005,POST_COTTON_IRRIGATED,post_cotton_irrigation_available;succeeding_variety,Post-cotton irrigation available,PYPS-2
+ROT-CND-0006,ROT-RULE-0006,SOYBEAN_MEDIUM_HEAVY_SOIL,soil_texture_class,Medium or Heavy soil,General
+ROT-CND-0007,ROT-RULE-0007,GREEN_MANURE_INCORPORATION,previous_crop_purpose;biomass_incorporated,Irrigated paddy,General
+ROT-CND-0008,ROT-RULE-0008,GREEN_MANURE_INCORPORATION,previous_crop_purpose;biomass_incorporated,Irrigated chillies,General
+ROT-CND-0009,ROT-RULE-0009,RICE_FALLOW_SEQUENCE,rice_fallow_context,Residual moisture / rice-fallow,"LBG-752, PU-31, MBG-1070"
+ROT-CND-0010,ROT-RULE-0010,RICE_FALLOW_SEQUENCE,rice_fallow_context,Residual moisture / rice-fallow,"MGG-295, WGG-42"
+ROT-CND-0011,ROT-RULE-0011,LIMITED_YASANGI_WATER,yasangi_water_availability,Limited Yasangi water,General
+ROT-CND-0012,ROT-RULE-0012,POST_COTTON_IRRIGATED,post_cotton_irrigation_available,Post-cotton irrigation available,General
+ROT-CND-0013,ROT-RULE-0013,POST_COTTON_IRRIGATED,post_cotton_irrigation_available,Post-cotton irrigation available,General

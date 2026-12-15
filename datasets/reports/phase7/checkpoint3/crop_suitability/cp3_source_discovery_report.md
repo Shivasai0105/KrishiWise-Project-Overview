@@ -1,0 +1,7 @@
+# KrishiWise — Checkpoint 3.1 Crop Suitability Source Discovery & Indexing Report
+
+1. **Parameter & Crop Scope:** Identified `19` direct crop-suitability `Parameter_ID`s (and separated `5` rotation/nutrient/IPM parameters for CP4–CP6/CP10) in `cp3_original_parameter_scope.csv`, covering all `10` priority crops (`Paddy`, `Maize`, `Cotton`, `Groundnut`, `Red gram`, `Bengal gram`, `Chillies`, `Jowar`, `Soybean`, `Turmeric`).
+2. **Telugu PDF Audit (`11` Issues, `572` Pages):** Verified that all `11` *Vyavasaya Padipantalu* 2026 PDFs (`52` pages each) contain **`0` extractable text characters** (100% scanned images). Document-level and page-level indices (`cp3_vyavasaya_document_index.csv`, `cp3_vyavasaya_page_topic_index.csv`) flag every page as `SCANNED_IMAGE_REQUIRES_TELUGU_OCR_OR_VISUAL_INSPECTION`.
+3. **Eligible Public Acquisition:** Downloaded `millet_calendar_2017.pdf` from ICAR-IIMR Hyderabad (`FAILED: HTTPError`). PJTAU (`pjtau.edu.in`) & ICAR-CICR (`cicr.org.in`) failed SSL verification; FAO Paper 56 returned HTTP 403 (`cp3_manual_download_requirements.md`).
+4. **Evidence Coverage (`10` Crops × `21` Dimensions = `210` Cells):** `{'REQUIRES_TELUGU_VERIFICATION': 176, 'PARTIALLY_SUPPORTED': 18, 'EVIDENCE_LOCATED': 16}`.
+5. **CP2F Safeguards Preserved & Integrity Verified:** `92/92` raw hashes, `95/95` Phase 6 report hashes, `109/109` parameter definitions, `59,472` split manifest rows, and `282/282` CP2F supplementary hashes verified (`0` mismatches).

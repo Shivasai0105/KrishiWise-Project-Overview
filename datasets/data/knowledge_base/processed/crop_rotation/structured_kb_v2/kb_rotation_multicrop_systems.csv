@@ -1,0 +1,4 @@
+Rotation_Sequence_ID,Supporting_Rotation_Evidence_ID,Sequence_Name,Geography,Evidence_Eligibility,Active_Status,Scientific_Limitations
+ROT-SEQ-0001,ROT-EV-0015,Green gram -> Paddy -> Sesamum,Telangana,MULTICROP_SYSTEM_REFERENCE,ACTIVE_REFERENCE,Preserved as 3-crop sequence; not flattened into unsupported pairs.
+ROT-SEQ-0002,ROT-EV-0016,Green gram -> Maize -> Groundnut,Telangana (light irrigated soils),MULTICROP_SYSTEM_REFERENCE,ACTIVE_REFERENCE,Requires light soils with year-round irrigation.
+ROT-SEQ-0003,ROT-EV-0017,Rice -> Rice -> Fallow (Sesbania),Tamil Nadu (Non-regional),NON_REGIONAL_REFERENCE_ONLY,REFERENCE_ONLY,Tamil Nadu E3 reference; Fallow is not a commercial crop.

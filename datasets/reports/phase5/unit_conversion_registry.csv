@@ -1,0 +1,11 @@
+Conversion_ID,Dimension,Original_Unit,Standardized_Unit,Conversion_Factor,Verification_Status,Prerequisites_and_Exclusions,Notes
+UCR-01,Area,acres,hectares (ha),0.404686,VERIFIED,None (exact mathematical factor),1 ha = 2.47105 acres
+UCR-02,Area,hectares (ha),acres,2.47105,VERIFIED,None,1 acre = 0.404686 ha
+UCR-03,Mass / Production,tonnes,quintals,10.0,VERIFIED,Exclude cotton (bales) and coconut (nuts),"1 tonne = 10 quintals = 1,000 kg"
+UCR-04,Mass / Production,kilograms (kg),quintals,0.01,VERIFIED,Check NSS b6q3 == '1' (kg) before converting,100 kg = 1 quintal
+UCR-05,Mass / Production (Cotton),bales (Indian cotton),tonnes,0.17,VERIFIED_WITH_CONDITION,Apply ONLY to lint cotton (170 kg/bale); verify seed cotton vs lint,Do not apply to Kapas
+UCR-06,Mass / Production (Coconut),nuts (count),tonnes,N/A (DO_NOT_CONVERT),PROHIBITED_BLANKET_CONVERSION,Keep count-based yield separate,Coconut reported in nuts
+UCR-07,Yield,tonnes/ha,quintals/ha,10.0,VERIFIED,Exclude count/bale crops until normalized,Used in Component E profitability
+UCR-08,Price,INR/kg,INR/quintal,100.0,VERIFIED_WITH_CONDITION,"For NSS b6q18, filter b6q3 == '1' (kg) first",100 kg/qtl
+UCR-09,Soil Density,kg/dm3,g/cm3,1.0,VERIFIED,None,1 kg/dm3 == 1 g/cm3
+UCR-10,Soil Concentration,g/kg,kg/ha,UNSUPPORTED_WITHOUT_DEPTH_AND_BD,CONDITIONAL_ON_DEPTH_BD,"Requires sampling depth (cm), bulk density (g/cm3), and coarse fragment %",Never convert total N to available N
